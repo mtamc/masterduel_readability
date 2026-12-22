@@ -56800,8 +56800,32 @@
             "fontsize": 15.05
         },
         {
+            "cardid": 22705,
+            "fontsize": 14.45
+        },
+        {
+            "cardid": 22706,
+            "fontsize": 13.8
+        },
+        {
+            "cardid": 22707,
+            "fontsize": 13.8
+        },
+        {
             "cardid": 22710,
             "fontsize": 25.8
+        },
+        {
+            "cardid": 22711,
+            "fontsize": 18.8
+        },
+        {
+            "cardid": 22712,
+            "fontsize": 20.05
+        },
+        {
+            "cardid": 22713,
+            "fontsize": 13.8
         },
         {
             "cardid": 22714,
@@ -56848,7 +56872,43 @@
             "fontsize": 12.55
         },
         {
+            "cardid": 22734,
+            "fontsize": 17.0
+        },
+        {
+            "cardid": 22735,
+            "fontsize": 13.8
+        },
+        {
             "cardid": 22736,
+            "fontsize": 28
+        },
+        {
+            "cardid": 22737,
+            "fontsize": 17.6
+        },
+        {
+            "cardid": 22738,
+            "fontsize": 17.55
+        },
+        {
+            "cardid": 22739,
+            "fontsize": 20.05
+        },
+        {
+            "cardid": 22740,
+            "fontsize": 13.8
+        },
+        {
+            "cardid": 22743,
+            "fontsize": 16.2
+        },
+        {
+            "cardid": 22744,
+            "fontsize": 28
+        },
+        {
+            "cardid": 22745,
             "fontsize": 28
         },
         {
@@ -56912,6 +56972,10 @@
             "fontsize": 13.05
         },
         {
+            "cardid": 22809,
+            "fontsize": 13.8
+        },
+        {
             "cardid": 22811,
             "fontsize": 13.8
         },
@@ -56948,6 +57012,10 @@
             "fontsize": 15.05
         },
         {
+            "cardid": 22923,
+            "fontsize": 13.9
+        },
+        {
             "cardid": 22924,
             "fontsize": 13.8
         },
@@ -56962,6 +57030,14 @@
         {
             "cardid": 22927,
             "fontsize": 15.05
+        },
+        {
+            "cardid": 22928,
+            "fontsize": 13.8
+        },
+        {
+            "cardid": 22929,
+            "fontsize": 17.55
         },
         {
             "cardid": 22930,
@@ -56998,6 +57074,26 @@
         {
             "cardid": 22938,
             "fontsize": 23.85
+        },
+        {
+            "cardid": 22939,
+            "fontsize": 28
+        },
+        {
+            "cardid": 22950,
+            "fontsize": 13.8
+        },
+        {
+            "cardid": 22951,
+            "fontsize": 16.1
+        },
+        {
+            "cardid": 22952,
+            "fontsize": 15.85
+        },
+        {
+            "cardid": 22953,
+            "fontsize": 17.55
         },
         {
             "cardid": 22954,
@@ -57064,6 +57160,10 @@
             "fontsize": 15.25
         },
         {
+            "cardid": 22970,
+            "fontsize": 15.05
+        },
+        {
             "cardid": 22971,
             "fontsize": 13.45
         },
@@ -57082,6 +57182,14 @@
         {
             "cardid": 22975,
             "fontsize": 16.2
+        },
+        {
+            "cardid": 22976,
+            "fontsize": 13.8
+        },
+        {
+            "cardid": 22977,
+            "fontsize": 12.7
         },
         {
             "cardid": 22978,
@@ -57104,6 +57212,10 @@
             "fontsize": 13.8
         },
         {
+            "cardid": 22983,
+            "fontsize": 13.8
+        },
+        {
             "cardid": 22984,
             "fontsize": 13.8
         },
@@ -57114,6 +57226,10 @@
         {
             "cardid": 22986,
             "fontsize": 12.55
+        },
+        {
+            "cardid": 22987,
+            "fontsize": 13.8
         },
         {
             "cardid": 22988,
@@ -57130,6 +57246,22 @@
         {
             "cardid": 22991,
             "fontsize": 15.05
+        },
+        {
+            "cardid": 22992,
+            "fontsize": 13.8
+        },
+        {
+            "cardid": 22993,
+            "fontsize": 20.05
+        },
+        {
+            "cardid": 22994,
+            "fontsize": 18.8
+        },
+        {
+            "cardid": 22995,
+            "fontsize": 20.05
         },
         {
             "cardid": 22996,
@@ -57180,6 +57312,10 @@
             "fontsize": 20.05
         },
         {
+            "cardid": 23008,
+            "fontsize": 19.55
+        },
+        {
             "cardid": 23009,
             "fontsize": 16.3
         },
@@ -57193,6 +57329,10 @@
         },
         {
             "cardid": 23013,
+            "fontsize": 16.3
+        },
+        {
+            "cardid": 23014,
             "fontsize": 16.3
         },
         {
@@ -57232,6 +57372,10 @@
             "fontsize": 20.05
         },
         {
+            "cardid": 23024,
+            "fontsize": 18.8
+        },
+        {
             "cardid": 23025,
             "fontsize": 20.05
         },
@@ -57252,12 +57396,24 @@
             "fontsize": 28
         },
         {
+            "cardid": 23033,
+            "fontsize": 13.8
+        },
+        {
+            "cardid": 23034,
+            "fontsize": 12.7
+        },
+        {
             "cardid": 23035,
             "fontsize": 13.7
         },
         {
             "cardid": 23128,
             "fontsize": 26.95
+        },
+        {
+            "cardid": 23135,
+            "fontsize": 28
         },
         {
             "cardid": 23137,
@@ -57296,6 +57452,34 @@
             "fontsize": 20.05
         },
         {
+            "cardid": 23170,
+            "fontsize": 16.75
+        },
+        {
+            "cardid": 23171,
+            "fontsize": 15.05
+        },
+        {
+            "cardid": 23172,
+            "fontsize": 13.8
+        },
+        {
+            "cardid": 23173,
+            "fontsize": 13.8
+        },
+        {
+            "cardid": 23174,
+            "fontsize": 13.8
+        },
+        {
+            "cardid": 23175,
+            "fontsize": 20.05
+        },
+        {
+            "cardid": 23176,
+            "fontsize": 20.4
+        },
+        {
             "cardid": 23179,
             "fontsize": 15.7
         },
@@ -57324,6 +57508,10 @@
             "fontsize": 15.05
         },
         {
+            "cardid": 23302,
+            "fontsize": 15.05
+        },
+        {
             "cardid": 23303,
             "fontsize": 19.1
         },
@@ -57332,12 +57520,28 @@
             "fontsize": 28
         },
         {
+            "cardid": 23348,
+            "fontsize": 12.55
+        },
+        {
             "cardid": 23353,
             "fontsize": 17.55
         },
         {
             "cardid": 23360,
             "fontsize": 13.8
+        },
+        {
+            "cardid": 23367,
+            "fontsize": 13.8
+        },
+        {
+            "cardid": 23372,
+            "fontsize": 13.65
+        },
+        {
+            "cardid": 23386,
+            "fontsize": 18.8
         },
         {
             "cardid": 23387,
@@ -57352,12 +57556,20 @@
             "fontsize": 20.05
         },
         {
+            "cardid": 23400,
+            "fontsize": 20.05
+        },
+        {
             "cardid": 23416,
             "fontsize": 16.15
         },
         {
             "cardid": 23419,
             "fontsize": 12.1
+        },
+        {
+            "cardid": 23486,
+            "fontsize": 14.9
         },
         {
             "cardid": 23487,

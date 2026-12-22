@@ -228396,8 +228396,59 @@
     {
         "effects": [
             {
-                "mainEffect": "\n\n① <b>BANISH 3 Level 10 or higher monsters from your Extra Deck, including a LIGHT Synchro Monster;</b> SEARCH 1 Field Spell.",
+                "mainEffect": "\n\n① While this card is in the Extra Monster Zone, it gains 500 ATK for every other Link Monster in the field and the GYs, also your opponent cannot target it with card effects.",
                 "originalPosition": 24909,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | QUICK | <b>You can Tribute 1 monster this card points to;</b> send 1 Cyberse monster from your Extra Deck to the GY, also this card can make up to 2 attacks on monsters during each Battle Phase this turn.",
+                "originalPosition": 24910,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "2+ Effect Monsters",
+        "name": "Decode Talker Integration",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "\n\n① HOPT | If a Link Monster you control would be used as Link Material for a Cyberse monster, this card in your hand can also be used as material.",
+                "originalPosition": 24911,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If this card is sent from the hand or field to the GY: You can send 1 Cyberse monster from your Deck to the GY, or if this Ritual Summoned card was sent to the GY, you can Special Summon that monster instead, also in either case, you cannot Special Summon for the rest of this turn, except Cyberse monsters.",
+                "originalPosition": 24912,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "You can Ritual Summon this card with \"Cynet Ritual\".",
+        "name": "Cyberse Code Magician",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "\n\n① HOPT | If this card is Link Summoned, or a monster(s) is Special Summoned to a zone(s) this card points to: <b>You can send 1 Spell from your hand or face-up field to the GY;</b> SEARCH 1 Ritual Monster.",
+                "originalPosition": 24913,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | <b>You can target 1 Ritual, Fusion, Synchro, or Xyz Monster this card points to;</b> Special Summon 1 monster from your GY with the same Type but a different card type (Ritual, Fusion, Synchro, or Xyz).",
+                "originalPosition": 24914,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "2 monsters with the same Type",
+        "name": "Cyberse Contract Witch",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "\n\n① <b>BANISH 3 Level 10 or higher monsters from your Extra Deck, including a LIGHT Synchro Monster;</b> SEARCH 1 Field Spell.",
+                "originalPosition": 24915,
                 "trailingText": ""
             }
         ],
@@ -228408,23 +228459,84 @@
     {
         "effects": [
             {
+                "mainEffect": "① HOPT | OPT | <b>Target 1 face-up monster on the field;</b> equip this card to it with the following effects.\n● The equipped monster is unaffected by Spell effects.\n● You can DESTROY this card, and if you do, SEARCH 1 \"Malefic\" card.",
+                "originalPosition": 24916,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "",
+                "originalPosition": 24918,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "",
+                "originalPosition": 24919,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If a card is in the Field Zone: <b>You can BANISH this card and 1 other \"Malefic\" card from your GY;</b> DESTROY all monsters on the field.",
+                "originalPosition": 24917,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Malefic Force",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "\n\nAdd to your hand, or place face-up in your Field Zone, 1 \"Malefic World\" from your Deck or GY, then Special Summon 1 \"Malefic\" monster from your Deck or Extra Deck in Defense Position, ignoring its Summoning conditions, then if your opponent controls a monster with 2500 or more ATK, all face-up monsters they currently control lose 2500 ATK until the end of this turn.",
+                "originalPosition": 24920,
+                "trailingText": "\n\nYou can activate this card from your hand by paying half your LP."
+            }
+        ],
+        "leadingText": "HOPT ACTIVATION",
+        "name": "Malefic Paradigm Shift",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "\n\n① If this card is Synchro Summoned using a \"Blackwing\" monster as material, it is treated as a Tuner while face-up on the field.",
+                "originalPosition": 24921,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② After this card is Synchro Summoned, it gains ATK equal to the total original ATK of the Synchro Monsters used as material, until the end of this turn.",
+                "originalPosition": 24922,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n③ Can attack all your opponent's monsters, once each. This card is PIERCING.",
+                "originalPosition": 24923,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "1 Tuner + 1+ non-Tuners",
+        "name": "Assault Blackwing - Kusanagi the Gathering Storm",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "\n\n① Cannot be destroyed by card effects.",
-                "originalPosition": 24910,
+                "originalPosition": 24924,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② Your opponent's monsters cannot attack, except Pendulum Monsters without a Level.",
-                "originalPosition": 24911,
+                "originalPosition": 24925,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ <b>You can Tribute 1 monster, then target 1 card your opponent controls;</b> DESTROY it, and if you do, inflict 1600 damage to your opponent.",
-                "originalPosition": 24912,
+                "originalPosition": 24926,
                 "trailingText": "\n\nYou can use this effect of \"Master Spirit Tech Force - Pendulum Ruler\" twice per turn."
             },
             {
                 "mainEffect": "\n\n④ OPT | You can place this card in your Pendulum Zone.",
-                "originalPosition": 24913,
+                "originalPosition": 24927,
                 "trailingText": "\n[Pendulum Effect]"
             }
         ],
@@ -228433,7 +228545,7 @@
         "pendulumEffects": [
             {
                 "mainEffect": "\nYOUR MAIN PHASE | HOPT | You can return this card to the Extra Deck, then you can add 1 Level 7 Pendulum Monster from your Deck or face-up Extra Deck to your hand.",
-                "originalPosition": 24914,
+                "originalPosition": 24928,
                 "trailingText": ""
             }
         ]
@@ -228442,12 +228554,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | QUICK | When your opponent activates a monster effect on the field or GY: <b>You can BANISH this card that was Special Summoned this turn until the End Phase;</b> NEGATE that effect, and if you do, BANISH it.",
-                "originalPosition": 24915,
+                "originalPosition": 24929,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② OPP'S MAIN PHASE | HOPT | QUICK | You can: Immediately after this effect resolves, Link Summon 1 Link Monster, and if this card you control would be used as material for that Link Summon, you can also use 1 Link-2 or lower monster your opponent controls.",
-                "originalPosition": 24916,
+                "originalPosition": 24930,
                 "trailingText": "\n\nNeither player can activate the effects of Link Monsters in response to this effect's activation."
             }
         ],
@@ -228459,17 +228571,17 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | If this card is Fusion Summoned using only LIGHT monsters: <b>You can pay 4000 LP;</b> SEARCH 1 \"Limiter Removal\".",
-                "originalPosition": 24917,
+                "originalPosition": 24931,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② This card is PIERCING.",
-                "originalPosition": 24918,
+                "originalPosition": 24932,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ While its ATK is higher than its original ATK, this card can make up to 3 attacks during each Battle Phase.",
-                "originalPosition": 24919,
+                "originalPosition": 24933,
                 "trailingText": ""
             }
         ],
@@ -228481,17 +228593,17 @@
         "effects": [
             {
                 "mainEffect": "① If you control no monsters, you can Special Summon this card (from your hand).",
-                "originalPosition": 24920,
+                "originalPosition": 24934,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is Special Summoned: <b>You can target 1 face-up monster your opponent controls;</b> NEGATE its effects until the end of this turn.",
-                "originalPosition": 24921,
+                "originalPosition": 24935,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ YOUR MAIN PHASE | HOPT | You can Fusion Summon 1 Machine Fusion Monster from your Extra Deck, using this card you control and monsters from your hand or field.",
-                "originalPosition": 24922,
+                "originalPosition": 24936,
                 "trailingText": ""
             }
         ],
@@ -228503,7 +228615,7 @@
         "effects": [
             {
                 "mainEffect": "\n\nWhen this card is activated: Fusion Summon 1 LIGHT Machine Fusion Monster from your Extra Deck, using monsters from your Deck, including \"Cyber Dragon\", also for the rest of this turn after this effect resolves, you cannot Special Summon, except Machine monsters, and you cannot declare attacks, except with the Summoned monster. When this card leaves the field, DESTROY that monster. When that monster is destroyed, DESTROY this card.",
-                "originalPosition": 24923,
+                "originalPosition": 24937,
                 "trailingText": ""
             }
         ],
@@ -228515,17 +228627,17 @@
         "effects": [
             {
                 "mainEffect": "\n\n① Gains ATK equal to the total original ATK of all other Synchro Monsters you control.",
-                "originalPosition": 24925,
+                "originalPosition": 24939,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is Synchro Summoned: You can Special Summon as many Dragon Synchro Monsters from your GY as possible, also you cannot Special Summon for the rest of this turn.",
-                "originalPosition": 24924,
+                "originalPosition": 24938,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | QUICK | When your opponent activates a monster effect: You can return 1 other Dragon Synchro Monster you control to the Extra Deck, and if you do, NEGATE that activation.",
-                "originalPosition": 24926,
+                "originalPosition": 24940,
                 "trailingText": ""
             }
         ],
@@ -228537,17 +228649,17 @@
         "effects": [
             {
                 "mainEffect": "",
-                "originalPosition": 24929,
+                "originalPosition": 24943,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n① Cannot be destroyed by card effects.",
-                "originalPosition": 24928,
+                "originalPosition": 24942,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② If this card is Special Summoned: You can add 1 card from your GY to your hand, and if you do, this card gains 2000 ATK.",
-                "originalPosition": 24927,
+                "originalPosition": 24941,
                 "trailingText": "\n\nYou can only use this effect of \"Red Nova Dragon - Burning Soul\" once per Duel, and only if you have Synchro Summoned \"Red Dragon Archfiend\"."
             }
         ],
@@ -228559,7 +228671,7 @@
         "effects": [
             {
                 "mainEffect": "\n\n① <b>Activate this card by revealing any number of monsters in your hand, then target Effect Monsters your opponent controls equal to the number of Tuners revealed +1;</b> those monsters lose 100 ATK for each card revealed, also their effects are negated. If none of those monsters are on the field, DESTROY this card.",
-                "originalPosition": 24930,
+                "originalPosition": 24944,
                 "trailingText": ""
             }
         ],
@@ -228571,12 +228683,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | If this card is Special Summoned: <b>You can target 1 other face-up monster on the field;</b> change its ATK to 0, NEGATE its effects, also it becomes DARK.",
-                "originalPosition": 24931,
+                "originalPosition": 24945,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | QUICK | When your opponent activates a card or effect: You can Fusion Summon 1 DARK Fusion Monster from your Extra Deck using DARK monsters on either field, including this card.",
-                "originalPosition": 24932,
+                "originalPosition": 24946,
                 "trailingText": ""
             }
         ],
@@ -228588,12 +228700,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | If this card is Special Summoned: You can DESTROY 1 Effect Monster your opponent controls, and if you do, this card gains ATK equal to that monster's original ATK.",
-                "originalPosition": 24933,
+                "originalPosition": 24947,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | QUICK | When your opponent activates a card or effect: You can Special Summon 1 Level 4 or lower WIND Tuner from your hand or GY (but NEGATE its effects), then immediately after this effect resolves, you can Synchro Summon 1 WIND Synchro Monster.",
-                "originalPosition": 24934,
+                "originalPosition": 24948,
                 "trailingText": ""
             }
         ],
@@ -228605,12 +228717,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | If this card is Special Summoned: <b>You can target an equal number of cards on each field;</b> DESTROY them.",
-                "originalPosition": 24935,
+                "originalPosition": 24949,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | QUICK | When your opponent activates a card or effect: <b>You can detach 1 material from this card;</b> Special Summon 1 Rank 4 DARK Xyz Monster from your Extra Deck, using this card you control (this is treated as an Xyz Summon, transfer this card's materials).",
-                "originalPosition": 24936,
+                "originalPosition": 24950,
                 "trailingText": ""
             }
         ],
@@ -228621,8 +228733,52 @@
     {
         "effects": [
             {
+                "mainEffect": "① HOPT | If this card is in your hand: <b>You can send 4 monsters with 2400 or more ATK and 1000 DEF from your hand, Deck, and/or face-up field to the GY;</b> Special Summon this card.",
+                "originalPosition": 24951,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | <b>You can target 1 Spell/Trap on each field;</b> DESTROY them, then Special Summon 1 \"Homunculus Token\" (Fairy/LIGHT/Level 2/ATK 800/DEF 800) to both players' fields in Defense Position, and if you do, this card gains 1600 ATK.",
+                "originalPosition": 24952,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Demiurge Ema",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "① You can Special Summon this card (from your hand) by Tributing 2 Fiend and/or Fairy monsters.",
+                "originalPosition": 24953,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② Cannot be destroyed by battle.",
+                "originalPosition": 24954,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n③ OPT | <b>You can activate this effect;</b> Special Summon as many \"Lord of Darkness Tokens\" (Fiend/DARK/Level 10/ATK 3000/DEF 1000) as possible to your field, but they cannot attack directly or be destroyed by battle, and are destroyed when this card is destroyed, also you cannot Special Summon other monsters for the rest of this turn.",
+                "originalPosition": 24955,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n④ If a monster is destroyed by battle: Inflict 700 damage to your opponent.",
+                "originalPosition": 24956,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Lord of Darkness",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "\n\nSEARCH 1 Thunder monster but you cannot Normal Summon/Set monsters with that name until the end of the next turn after this card resolves.",
-                "originalPosition": 24937,
+                "originalPosition": 24957,
                 "trailingText": ""
             }
         ],
@@ -228631,15 +228787,63 @@
         "pendulumEffects": []
     },
     {
+        "effects": [],
+        "leadingText": "<b>You can reveal this card in your hand;</b> immediately after this effect resolves, Normal Summon 1 \"Dark Tuner\" monster. You can only use this effect of \"Dark Tuner Catastrogue\" once per turn. Once per turn, if you control this Normal Summoned/Set card: You can Tribute both this face-up card and 1 face-up non-Tuner with a lower Level, and if you do, Special Summon 1 Synchro Monster from your Extra Deck with a Level equal to the difference in Levels of those monsters (this is treated as a Synchro Summon), then you can DESTROY 1 card your opponent controls.",
+        "name": "Dark Tuner Catastrogue",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [],
+        "leadingText": "<b>You can reveal this card in your hand;</b> immediately after this effect resolves, Normal Summon 1 \"Dark Tuner\" monster. You can only use this effect of \"Dark Tuner Nightmare Hand\" once per turn. If this card is Normal Summoned: You can Special Summon 1 Level 2 or lower monster from your hand. Once per turn, if you control this Normal Summoned/Set card: You can Tribute both this face-up card and 1 face-up non-Tuner with a lower Level, and if you do, Special Summon 1 Synchro Monster from your Extra Deck with a Level equal to the difference in Levels of those monsters (this is treated as a Synchro Summon).",
+        "name": "Dark Tuner Nightmare Hand",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [],
+        "leadingText": "<b>You can send any number of face-down cards from your Spell & Trap Zone to the GY;</b> inflict 800 damage to your opponent for each card sent to the GY, also your opponent takes no effect damage from non-Fiend monsters' effects for the rest of this turn. You can only use this effect of \"Gatling Ogre\" thrice per turn. Once per turn, when this card is targeted for an attack: You can inflict 500 damage to your opponent for each Attack Position monster they control, then end the Battle Phase.",
+        "name": "Gatling Ogre",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [],
+        "leadingText": "During your Main Phase: You can Special Summon 1 Fiend monster from your hand. If you have no cards in your hand (QUICK EFFECT): <b>You can BANISH this card from your GY;</b> your opponent chooses 1 of these effects for you to apply. \n\n● Reveal the top card of your Deck, and if it is a monster, your opponent takes any effect damage you would have taken this turn instead. If it isn't, you take 4000 damage. \n\n● You take no effect damage this turn. \n\nYou can only use each effect of \"Infernity Doom Slinger\" once per turn.",
+        "name": "Infernity Doom Slinger",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [],
+        "leadingText": "1+ Link Monsters\n\nWhile face-up on the field, this card is also LIGHT, WATER, FIRE, and WIND-Attribute, also it is unaffected by the activated effects of monsters with the same Attribute. If this card is Link Summoned, or at the end of the Damage Step if this card battled: DESTROY as many monsters your opponent controls as possible, then inflict 300 damage to your opponent for each Link Monster in your GY. If this card with 1000 or more ATK would be destroyed, you can change its ATK to be 1000 less than its current ATK instead.",
+        "name": "Perfectron Hydradrive Dragon",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "Special Summoned with the effect of \"Demiurge Ema.\"",
+                "originalPosition": 0,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Homunculus Token",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [],
+        "leadingText": "Special Summoned with the effect of \"Lord of Darkness. \" This Token cannot attack directly or be destroyed by battle.",
+        "name": "Lord of Darkness Token",
+        "pendulumEffects": []
+    },
+    {
         "effects": [
             {
                 "mainEffect": "\n\n① OPP'S MAIN PHASE | HOPT | QUICK | You can: Immediately after this effect resolves, Link Summon 1 Link Monster using materials you control, including this card.",
-                "originalPosition": 24938,
+                "originalPosition": 24958,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② A Link Monster that used this card as material cannot be destroyed by your opponent's card effects.",
-                "originalPosition": 24939,
+                "originalPosition": 24959,
                 "trailingText": ""
             }
         ],
@@ -228651,12 +228855,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | If this card is Link Summoned using a Fusion, Synchro, Xyz, or Link Monster as material: <b>You can target 1 card on the field or in either GY;</b> BANISH it, also your monsters cannot attack directly this turn.",
-                "originalPosition": 24940,
+                "originalPosition": 24960,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | QUICK | When your opponent activates a card or effect: <b>You can target 2 face-up monsters on the field, including a monster you control;</b> BANISH both until the End Phase.",
-                "originalPosition": 24941,
+                "originalPosition": 24961,
                 "trailingText": ""
             }
         ],
@@ -228668,17 +228872,17 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | You can Special Summon this card (from your hand) by sending 1 card from your hand or field to the GY.",
-                "originalPosition": 24942,
+                "originalPosition": 24962,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is Normal or Special Summoned: You can Set 1 \"Sinful Spoils\" Spell/Trap from your Deck.",
-                "originalPosition": 24943,
+                "originalPosition": 24963,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ OPP'S TURN | HOPT | If this card is sent from its owner's hand or field to the GY: You can send 1 card from your hand or field to the GY, and if you do, Special Summon this card.",
-                "originalPosition": 24944,
+                "originalPosition": 24964,
                 "trailingText": ""
             }
         ],
@@ -228690,12 +228894,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① QUICK | <b>You can detach 2 materials from this card;</b> send all other cards from the field to the GY.",
-                "originalPosition": 24945,
+                "originalPosition": 24965,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② OPT | If another card(s) you control is destroyed by battle or an opponent's card effect: You can attach 1 card from your hand, Deck, or Extra Deck to this card.",
-                "originalPosition": 24946,
+                "originalPosition": 24966,
                 "trailingText": ""
             }
         ],
@@ -228707,17 +228911,17 @@
         "effects": [
             {
                 "mainEffect": "① Your opponent cannot activate monster effects in response to the activation of your Normal Trap Cards.",
-                "originalPosition": 24947,
+                "originalPosition": 24967,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can target 1 Normal Trap in your GY;</b> Set it to your field, but it cannot be activated unless you control a Fiend monster.",
-                "originalPosition": 24948,
+                "originalPosition": 24968,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | If another monster(s) leaves the field by your Normal Trap effect (except during the Damage Step): You can DESTROY 1 card in your opponent's hand (at random) or their field.",
-                "originalPosition": 24949,
+                "originalPosition": 24969,
                 "trailingText": ""
             }
         ],
@@ -228729,17 +228933,17 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If a \"Sinful Spoils\" card is in either player's GY, you can Special Summon this card (from your hand).",
-                "originalPosition": 24950,
+                "originalPosition": 24970,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② Your opponent must Set Spell/Trap Cards before activating them.",
-                "originalPosition": 24951,
+                "originalPosition": 24971,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | If a Spell/Trap becomes Set on the field, while this card is in the Monster Zone (except during the Damage Step): <b>You can target 1 card you control and 1 card your opponent controls;</b> DESTROY them.",
-                "originalPosition": 24952,
+                "originalPosition": 24972,
                 "trailingText": ""
             }
         ],
@@ -228751,12 +228955,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① While this Xyz Summoned monster is on the field, neither player can activate the effects of monsters with 3000 or more ATK.",
-                "originalPosition": 24953,
+                "originalPosition": 24973,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② OPT | <b>You can detach 1 material from this card;</b> BOUNCE 1 monster.",
-                "originalPosition": 24954,
+                "originalPosition": 24974,
                 "trailingText": ""
             }
         ],
@@ -228768,7 +228972,7 @@
         "effects": [
             {
                 "mainEffect": "\n\n① <b>Send 1 monster from your Extra Deck to the GY, then target 1 monster your opponent controls with the same card type (Fusion, Synchro, Xyz, Pendulum, or Link);</b> shuffle it into the Deck.",
-                "originalPosition": 24955,
+                "originalPosition": 24975,
                 "trailingText": ""
             }
         ],
@@ -228780,17 +228984,17 @@
         "effects": [
             {
                 "mainEffect": "① This card's name becomes \"Dark Magician\" while on the field or in the GY.",
-                "originalPosition": 24956,
+                "originalPosition": 24976,
                 "trailingText": "\n\nHOPT | You can use ONE of:"
             },
             {
                 "mainEffect": "\n\n② If this card is in your hand: <b>You can reveal 1 Spell in your hand;</b> Special Summon this card, then you can Set 1 Spell/Trap that mentions \"Dark Magician\" from your Deck.",
-                "originalPosition": 24957,
+                "originalPosition": 24977,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ QUICK | <b>You can DISCARD 1 Spell;</b> DESTROY all Spells/Traps your opponent controls.",
-                "originalPosition": 24958,
+                "originalPosition": 24978,
                 "trailingText": ""
             }
         ],
@@ -228802,7 +229006,7 @@
         "effects": [
             {
                 "mainEffect": "\n\nEach player can Special Summon 1 DARK Spellcaster monster from their hand or Deck (but neither player can activate their effects this turn), then if you Special Summoned a monster whose original name is \"Dark Magician\" or \"Dark Magician Girl\", you can SEARCH 1 Spell/Trap that mentions \"Dark Magician\" except \"Dark Magical Curtain\".",
-                "originalPosition": 24959,
+                "originalPosition": 24979,
                 "trailingText": ""
             }
         ],
@@ -228814,12 +229018,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | If this card is Special Summoned from the Extra Deck: You can shuffle 5 monsters from your GY into the Deck, then DRAW 2 cards, and if you do, this card gains 1000 ATK.",
-                "originalPosition": 24960,
+                "originalPosition": 24980,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② If this card DESTROYS a monster by battle: Inflict damage to your opponent equal to that monster's original ATK.",
-                "originalPosition": 24961,
+                "originalPosition": 24981,
                 "trailingText": ""
             }
         ],
@@ -228831,17 +229035,17 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | If this card is Fusion Summoned using only LIGHT monsters: <b>You can pay 4000 LP;</b> SEARCH 1 \"Limiter Removal\".",
-                "originalPosition": 24962,
+                "originalPosition": 24982,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② This card is PIERCING.",
-                "originalPosition": 24963,
+                "originalPosition": 24983,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ While its ATK is higher than its original ATK, this card can make up to 3 attacks during each Battle Phase.",
-                "originalPosition": 24964,
+                "originalPosition": 24984,
                 "trailingText": ""
             }
         ],
@@ -228853,17 +229057,17 @@
         "effects": [
             {
                 "mainEffect": "\n\n① Cannot be destroyed by card effects. Neither player can target this card with card effects.",
-                "originalPosition": 24965,
+                "originalPosition": 24985,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② YOUR MAIN PHASE | You can DESTROY 1 monster your opponent controls, and if you do, inflict damage to your opponent equal to that monster's original ATK. You can use this effect a number of times per turn up to the number of Normal Monsters used as material for this card.",
-                "originalPosition": 24966,
+                "originalPosition": 24986,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ OPT | QUICK | When a card or effect is activated: <b>You can DISCARD 1 card;</b> NEGATE the activation, and if you do, DESTROY that card, and if you do that, this card gains 1000 ATK.",
-                "originalPosition": 24967,
+                "originalPosition": 24987,
                 "trailingText": ""
             }
         ],
@@ -228875,17 +229079,17 @@
         "effects": [
             {
                 "mainEffect": "\n\n① Gains 300 ATK for each material used for its Summon. Can make a number of attacks on monsters each Battle Phase, up to the number of Fusion Monsters used as material for its Summon.",
-                "originalPosition": 24968,
+                "originalPosition": 24988,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② After damage calculation, if this card battled a monster: DESTROY that monster, and if you do, inflict damage to your opponent equal to its original ATK.",
-                "originalPosition": 24969,
+                "originalPosition": 24989,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ If this Fusion Summoned card is destroyed: Special Summon 1 Warrior monster from your hand or Deck.",
-                "originalPosition": 24970,
+                "originalPosition": 24990,
                 "trailingText": ""
             }
         ],
@@ -228897,17 +229101,17 @@
         "effects": [
             {
                 "mainEffect": "\n\n① Can attack a number of times each Battle Phase, up to the number of non-Tuners used for its Synchro Summon.",
-                "originalPosition": 24971,
+                "originalPosition": 24991,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② OPT | QUICK | When a card or effect is activated: You can NEGATE the activation, and if you do, DESTROY it.",
-                "originalPosition": 24972,
+                "originalPosition": 24992,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ When this face-up card leaves the field: You can Special Summon 1 \"Shooting Star Dragon\" from your Extra Deck.",
-                "originalPosition": 24973,
+                "originalPosition": 24993,
                 "trailingText": ""
             }
         ],
@@ -228918,18 +229122,35 @@
     {
         "effects": [
             {
+                "mainEffect": "\n\n① HOPT | QUICK | <b>You can target cards in your opponent's field and/or GY, up to the number of different card types (Ritual, Fusion, Synchro, Xyz) in your field and GY;</b> BOUNCE them, also this card gains 500 ATK for each returned card.",
+                "originalPosition": 24994,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If a monster this card points to is destroyed by battle, or sent to the GY: <b>You can target 1 Cyberse monster in your GY;</b> Special Summon it.",
+                "originalPosition": 24995,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "3+ Effect Monsters",
+        "name": "Firewall Dragon Singularity",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "\n\n① You can only control 1 \"Mirrorjade the Iceblade Dragon\".",
-                "originalPosition": 24974,
+                "originalPosition": 24996,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② OPT | QUICK | <b>You can send 1 Fusion Monster from your Extra Deck to the GY that mentions \"Fallen of Albaz\" as material;</b> BANISH 1 monster on the field, also this card cannot use this effect next turn.",
-                "originalPosition": 24975,
+                "originalPosition": 24997,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ If this Fusion Summoned card in its owner's control leaves the field by an opponent's card: You can DESTROY all monsters your opponent controls during the End Phase of this turn.",
-                "originalPosition": 24976,
+                "originalPosition": 24998,
                 "trailingText": ""
             }
         ],
@@ -228941,7 +229162,7 @@
         "effects": [
             {
                 "mainEffect": "<b>DISCARD 1 card;</b> Fusion Summon 1 Fusion Monster from your Extra Deck, using monsters from either field.",
-                "originalPosition": 24977,
+                "originalPosition": 24999,
                 "trailingText": "\n\nNeither player can activate cards or effects in response to this card's activation."
             }
         ],
@@ -228953,7 +229174,7 @@
         "effects": [
             {
                 "mainEffect": "\n\n① The original ATK of this card becomes 1200 x the number of materials used for its Special Summon.",
-                "originalPosition": 24978,
+                "originalPosition": 25000,
                 "trailingText": ""
             }
         ],
@@ -228965,7 +229186,7 @@
         "effects": [
             {
                 "mainEffect": "\n\n<b>DISCARD 1 card;</b> take 2 cards from your Deck with different names from each other, that are \"Charmer\" monsters, \"Familiar-Possessed\" monsters, and/or \"Possessed\" Spells/Traps, add 1 of them to your hand, and Set the other.",
-                "originalPosition": 24979,
+                "originalPosition": 25001,
                 "trailingText": ""
             }
         ],
@@ -228977,7 +229198,7 @@
         "effects": [
             {
                 "mainEffect": "\n\n① When a card or effect is activated that includes an effect that Special Summons a monster(s): NEGATE that effect, then if you have a Trap in your GY, DESTROY that card. If you activated this card from your hand, you cannot activate the effects of LIGHT, EARTH, and WIND monsters for the rest of this Duel.",
-                "originalPosition": 24980,
+                "originalPosition": 25002,
                 "trailingText": ""
             }
         ],
@@ -228989,12 +229210,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① If this card is Fusion Summoned: <b>You can place 1 WIND monster from your GY on the bottom of the Deck, then target 1 monster your opponent controls;</b> take control of that monster.",
-                "originalPosition": 24981,
+                "originalPosition": 25003,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② OPP'S TURN | QUICK | <b>You can target 2 cards on the field, including a WIND monster you control;</b> place them on the bottom of the Deck in any order.",
-                "originalPosition": 24982,
+                "originalPosition": 25004,
                 "trailingText": ""
             }
         ],
@@ -229006,12 +229227,12 @@
         "effects": [
             {
                 "mainEffect": "① Monsters your opponent controls lose 1500 DEF while you control a Tribute Summoned monster.",
-                "originalPosition": 24983,
+                "originalPosition": 25005,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② If this card is Tributed: <b>You can activate 1 of these effects (but you can only use each effect of \"Clown Crew Cappello\" once per turn);</b> \n● Shuffle all Pendulum Monsters from the face-up Extra Decks and the field into the Deck.\n● Special Summon 1 non-Pendulum \"Clown Crew\" monster from your Deck or Extra Deck, ignoring its Summoning conditions.",
-                "originalPosition": 24984,
+                "originalPosition": 25006,
                 "trailingText": "\n[Pendulum Effect]"
             }
         ],
@@ -229020,7 +229241,7 @@
         "pendulumEffects": [
             {
                 "mainEffect": "\nYOUR MAIN PHASE | HOPT | You can send 1 non-Pendulum \"Clown Crew\" card from your Deck to the GY, and if you do, Special Summon this card, also until the end of the next turn after this effect resolves, you cannot activate the effect of monsters Special Summoned from the Deck or Extra Deck.",
-                "originalPosition": 24985,
+                "originalPosition": 25007,
                 "trailingText": ""
             }
         ]
@@ -229029,17 +229250,17 @@
         "effects": [
             {
                 "mainEffect": "\n\n① If this card is destroyed: You can Special Summon 1 \"Black Rose Dragon\" from your GY.",
-                "originalPosition": 24988,
+                "originalPosition": 25010,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can reveal this card in your hand;</b> shuffle it into the Deck, and if you do, change the ATK of 1 monster on the field to 0.",
-                "originalPosition": 24986,
+                "originalPosition": 25008,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | If this card is Special Summoned, or if a monster(s) is Special Summoned to your opponent's field: You can DESTROY all cards on the field.",
-                "originalPosition": 24987,
+                "originalPosition": 25009,
                 "trailingText": ""
             }
         ],
@@ -229051,12 +229272,12 @@
         "effects": [
             {
                 "mainEffect": "",
-                "originalPosition": 24990,
+                "originalPosition": 25012,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n① MAIN PHASE | HOPT | QUICK | If this card was Special Summoned this turn: <b>You can target Spells/Traps on the field, up to the number of monsters with a Predator Counter;</b> DESTROY them.",
-                "originalPosition": 24989,
+                "originalPosition": 25011,
                 "trailingText": ""
             }
         ],
@@ -229067,13 +229288,35 @@
     {
         "effects": [
             {
+                "mainEffect": "",
+                "originalPosition": 25015,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n① If this card is Special Summoned: You can change all monsters your opponent controls to Attack Position.",
+                "originalPosition": 25013,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If your opponent has a monster in their field or GY: <b>You can detach 1 material from this card;</b> send 1 Machine monster from your Deck/Extra Deck to the GY, then you can apply this effect.\n● Choose 1 Machine Xyz Monster in your GY, and this card's name becomes that monster's name until the End Phase.",
+                "originalPosition": 25014,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "2 Level 4 Machine monsters",
+        "name": "Gaming Gamer GG",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "\n\n① Your opponent cannot target Fusion Monsters you control with card effects.",
-                "originalPosition": 24991,
+                "originalPosition": 25016,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is sent to the GY as material for a Fusion Summon: You can Special Summon 1 Fusion Monster from your Extra Deck in Defense Position (but NEGATE its effects, also return it to the Extra Deck during the End Phase), also for the rest of this turn, you cannot Special Summon from the Extra Deck, except Fusion Monsters.",
-                "originalPosition": 24992,
+                "originalPosition": 25017,
                 "trailingText": ""
             }
         ],
@@ -229085,12 +229328,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If you have a card in your Pendulum Zone and this card is in your hand: You can Special Summon this card.",
-                "originalPosition": 24993,
+                "originalPosition": 25018,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can pay 1000 LP;</b> DESTROY 1 Pendulum Monster Card in your hand or face-up field, then you can add 1 Pendulum Monster from your Deck to your face-up Extra Deck.",
-                "originalPosition": 24994,
+                "originalPosition": 25019,
                 "trailingText": "\n\n[Pendulum Effect]"
             }
         ],
@@ -229099,12 +229342,12 @@
         "pendulumEffects": [
             {
                 "mainEffect": "\n① You cannot Pendulum Summon, except Pendulum Monsters (this effect cannot be negated).",
-                "originalPosition": 24995,
+                "originalPosition": 25020,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If a monster(s) with 1000 ATK or less is Special Summoned (except during the Damage Step): You can BOUNCE this card.",
-                "originalPosition": 24996,
+                "originalPosition": 25021,
                 "trailingText": ""
             }
         ]
@@ -229113,17 +229356,17 @@
         "effects": [
             {
                 "mainEffect": "① You can Tribute additional monsters when you Tribute Summon this card face-up.",
-                "originalPosition": 24997,
+                "originalPosition": 25022,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② If this card is Tribute Summoned: You can place VIP Counters on this card equal to the number of monsters Tributed for its Tribute Summon.",
-                "originalPosition": 24998,
+                "originalPosition": 25023,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ QUICK | When your opponent activates a card or effect: <b>You can remove 1 VIP Counter from this card;</b> toss a coin and call it. If you call it right, NEGATE that effect. If you call it wrong, this card's original ATK becomes halved until the end of this turn.",
-                "originalPosition": 24999,
+                "originalPosition": 25024,
                 "trailingText": ""
             }
         ],
@@ -229135,12 +229378,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If this card is in your hand: <b>You can target 1 face-up monster on the field;</b> Special Summon this card, also that target becomes a Spellcaster monster. The next time that target would be destroyed by card effect this turn, it is not destroyed, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Spellcaster monsters.",
-                "originalPosition": 25000,
+                "originalPosition": 25025,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is Tributed, or banished, to activate a Spellcaster monster's effect: You can add this card to your hand.",
-                "originalPosition": 25001,
+                "originalPosition": 25026,
                 "trailingText": ""
             }
         ],
@@ -229151,18 +229394,52 @@
     {
         "effects": [
             {
+                "mainEffect": "\n\n① HOPT | <b>You can Tribute this card;</b> Special Summon 1 Machine monster from your Deck whose ATK equals its own DEF, but BOUNCE it during the End Phase.",
+                "originalPosition": 25027,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | <b>You can BANISH this card from your GY and DISCARD 1 card;</b> Special Summon 1 \"Iron Rubble Token\" (Machine/EARTH/Level 1/ATK 0/DEF 0), but it cannot be used as material for a Fusion, Synchro, or Link Summon.",
+                "originalPosition": 25028,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "Cannot be Normal Summoned if you control a monster.",
+        "name": "Checkker",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "① HOPT | If this card is in your hand: <b>You can BANISH Machine Link Monsters from your Extra Deck whose combined Link Ratings equal exactly 5;</b> Special Summon this card.",
+                "originalPosition": 25029,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | <b>You can target 1 card you control and 1 card your opponent controls;</b> BOUNCE them. This is a QUICK EFFECT if this card is linked to a Link-3 or higher Machine Link Monster.",
+                "originalPosition": 25030,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Rustin Mammoth",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "① HOPT | If this card is in your hand: <b>You can DISCARD 1 other card;</b> Special Summon this card.",
-                "originalPosition": 25002,
+                "originalPosition": 25031,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If an Xyz Monster(s) is sent to the GY, while this card is in your GY (except during the Damage Step): <b>You can BANISH this card;</b> Special Summon 1 Zombie monster from your GY.",
-                "originalPosition": 25003,
+                "originalPosition": 25032,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | During the Standby Phase of the next turn after this card was banished: <b>You can target 1 Zombie Xyz Monster you control;</b> attach this banished card to it.",
-                "originalPosition": 25004,
+                "originalPosition": 25033,
                 "trailingText": ""
             }
         ],
@@ -229174,12 +229451,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① MAIN PHASE | HOPT | QUICK | <b>You can detach 1 material from this card, then target 1 Zombie monster in your GY;</b> Special Summon it, then you can NEGATE the effects of 1 monster your opponent controls with ATK less than or equal to that monster.",
-                "originalPosition": 25005,
+                "originalPosition": 25034,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is sent to the GY: <b>You can target 1 monster in either GY;</b> shuffle it into the Deck.",
-                "originalPosition": 25006,
+                "originalPosition": 25035,
                 "trailingText": ""
             }
         ],
@@ -229191,12 +229468,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | <b>You can reveal this card in your hand;</b> Special Summon 1 \"GMX\" monster or 1 Dinosaur monster from your hand, also you can only attack directly with \"GMX\" monsters for the rest of this turn.",
-                "originalPosition": 25007,
+                "originalPosition": 25036,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is Special Summoned by a monster effect: You can Special Summon 1 Level 4 or lower \"GMX\" or Dinosaur monster from your hand, GY, or BANISHment in Defense Position.",
-                "originalPosition": 25008,
+                "originalPosition": 25037,
                 "trailingText": ""
             }
         ],
@@ -229208,12 +229485,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If this card is in your hand and you control a \"GMX\" monster or a Dinosaur monster: You can Special Summon this card.",
-                "originalPosition": 25009,
+                "originalPosition": 25038,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can target 1 face-up monster on the field;</b> EXCAVATE the top cards of your Deck until you EXCAVATE a Dinosaur monster, send that Dinosaur monster to the GY, and if you do, the targeted monster becomes a Dinosaur monster (until the end of this turn), also shuffle the rest into the Deck.",
-                "originalPosition": 25010,
+                "originalPosition": 25039,
                 "trailingText": ""
             }
         ],
@@ -229225,27 +229502,27 @@
         "effects": [
             {
                 "mainEffect": "",
-                "originalPosition": 25013,
+                "originalPosition": 25042,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25014,
+                "originalPosition": 25043,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25015,
+                "originalPosition": 25044,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n① Gains these effects based on the number of Dinosaur monsters used as Fusion Material for this card.\n● 3+: Your opponent cannot target this card with card effects.\n● 4+: Can make up to 3 attacks during each Battle Phase.\n● 5+: Each time your opponent Normal or Special Summons a monster(s), they lose 800 LP.",
-                "originalPosition": 25011,
+                "originalPosition": 25040,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② OPT | If you EXCAVATE a card(s) by a \"GMX\" card effect: You can DESTROY all other monsters on the field.",
-                "originalPosition": 25012,
+                "originalPosition": 25041,
                 "trailingText": ""
             }
         ],
@@ -229257,22 +229534,22 @@
         "effects": [
             {
                 "mainEffect": "",
-                "originalPosition": 25018,
+                "originalPosition": 25047,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25019,
+                "originalPosition": 25048,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n① HOPT | If this card is Special Summoned: You can SEARCH 1 \"GMX\" card.",
-                "originalPosition": 25016,
+                "originalPosition": 25045,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② If you EXCAVATE a card(s) by a \"GMX\" card effect: <b>You can activate the following effect, based on where this card is at activation (but you can only use each effect of \"Evolved Daneen\" once per turn);</b> \n● Field: Gain 1500 LP.\n● GY: Special Summon this card.",
-                "originalPosition": 25017,
+                "originalPosition": 25046,
                 "trailingText": ""
             }
         ],
@@ -229284,12 +229561,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① Fusion Summon 1 Dinosaur Fusion Monster from your Extra Deck using monsters from your hand or field. If your opponent controls a monster, you can also use 1 \"GMX\" monster in your Deck as material.",
-                "originalPosition": 25020,
+                "originalPosition": 25049,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② YOUR MAIN PHASE | <b>You can BANISH this card from your GY;</b> EXCAVATE the top cards of your Deck until you EXCAVATE a \"GMX\" card, add that \"GMX\" card to your hand, also shuffle the rest into the Deck.",
-                "originalPosition": 25021,
+                "originalPosition": 25050,
                 "trailingText": ""
             }
         ],
@@ -229301,12 +229578,12 @@
         "effects": [
             {
                 "mainEffect": "① Your opponent cannot activate cards or effects when you Normal or Special Summon a \"GMX\" monster(s).",
-                "originalPosition": 25022,
+                "originalPosition": 25051,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② YOUR MAIN PHASE | HOPT | You can Set 1 \"GMX\" Spell/Trap from your Deck, except \"GMX Lab #5\", then place 1 card from your hand on top of the Deck.",
-                "originalPosition": 25023,
+                "originalPosition": 25052,
                 "trailingText": ""
             }
         ],
@@ -229318,7 +229595,7 @@
         "effects": [
             {
                 "mainEffect": "\n\n① OPT | When your opponent activates a monster effect on the field (except during the Damage Step): You can EXCAVATE the top 5 cards of your Deck, then if you excavated a \"GMX\" card(s), NEGATE that activated effect, also place all the excavated cards on the top or bottom of the Deck in any order.",
-                "originalPosition": 25024,
+                "originalPosition": 25053,
                 "trailingText": ""
             }
         ],
@@ -229327,20 +229604,109 @@
         "pendulumEffects": []
     },
     {
+        "effects": [],
+        "leadingText": "Special Summoned with the effect of \"Checkker. \" It cannot be used as material for a Fusion, Synchro, or Link Summon.",
+        "name": "Iron Rubble Token",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "\n\n① <b>You can DISCARD this card;</b> place 1 Continuous Trap that mentions \"Light and Darkness Ritual\" from your Deck or GY, face-up on your field.",
+                "originalPosition": 25054,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② While you have a Ritual Spell in your GY, this card is unaffected by your opponent's activated effects.",
+                "originalPosition": 25055,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n③ YOUR MAIN PHASE | OPT | You can BANISH 2 cards your opponent controls.",
+                "originalPosition": 25056,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by shuffling 1 Spellcaster or Warrior Ritual Monster from your hand or GY into the Deck. You can only Special Summon \"Black Chaos\" once per turn this way.",
+        "name": "Black Chaos",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "① HOPT | If this card is in your hand or GY: <b>You can target 3 other cards in the GYs and/or face-up BANISHment, including a card that mentions \"Light and Darkness Ritual\";</b> place them on the bottom of the Deck in any order, and if you do, Special Summon this card.",
+                "originalPosition": 25057,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If this card is sent to the GY: <b>You can send 1 Ritual Spell from your hand or Deck to the GY;</b> SEARCH 1 Ritual Monster whose name is mentioned on that card.",
+                "originalPosition": 25058,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Skull Archfiend of Chaos",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "① HOPT | If this card is Normal or Special Summoned: You can reveal your entire hand, and if you revealed a card that mentions \"Light and Darkness Ritual\", you can DRAW 3 cards, then DISCARD 2 cards, also for the rest of this turn, you can only Special Summon once from the Extra Deck.",
+                "originalPosition": 25059,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | <b>You can Tribute this card;</b> Special Summon 1 Ritual Monster that mentions \"Light and Darkness Ritual\" from your hand.",
+                "originalPosition": 25060,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Celtic Mystic",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "① HOPT | QUICK | <b>You can DISCARD this card, then activate 1 of these effects;</b> \n● The next battle or effect damage you take this turn will become 0.\n● Set 1 Quick-Play Spell or Trap that mentions \"Light and Darkness Ritual\" from your Deck. It can be activated this turn.",
+                "originalPosition": 25061,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "",
+                "originalPosition": 25063,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "",
+                "originalPosition": 25064,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② If you Ritual Summon exactly 1 Level 8 Ritual Monster with a card effect that requires use of monsters, this card can be used as the entire Tribute.",
+                "originalPosition": 25062,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Griffoh",
+        "pendulumEffects": []
+    },
+    {
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | <b>You can reveal this card in your hand;</b> SEARCH 1 \"Sacred Beast\" Trap then DISCARD 1 card.",
-                "originalPosition": 25025,
+                "originalPosition": 25065,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② Gains 1000 ATK/DEF for each Trap in the GYs.",
-                "originalPosition": 25026,
+                "originalPosition": 25066,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ OPT | QUICK | <b>You can target 1 Spell/Trap on the field;</b> DESTROY it. Neither player can activate cards or effects in response to this effect's activation.",
-                "originalPosition": 25027,
+                "originalPosition": 25067,
                 "trailingText": ""
             }
         ],
@@ -229352,17 +229718,17 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | <b>You can reveal this card in your hand;</b> SEARCH 1 \"Sacred Beast\" Spell then DISCARD 1 card.",
-                "originalPosition": 25028,
+                "originalPosition": 25068,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② OPT | If a monster(s) is sent to your opponent's GY: Inflict 1000 damage to your opponent.",
-                "originalPosition": 25029,
+                "originalPosition": 25069,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ If this card is destroyed: <b>You can activate this effect;</b> you take no damage this turn.",
-                "originalPosition": 25030,
+                "originalPosition": 25070,
                 "trailingText": ""
             }
         ],
@@ -229374,12 +229740,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | <b>You can reveal this card in your hand;</b> SEARCH 1 \"Sacred Beast\" monster except \"Infinity of the Sacred Beasts - Raviel, Lord of Phantasms\", then DISCARD 1 card.",
-                "originalPosition": 25031,
+                "originalPosition": 25071,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② OPT | QUICK | <b>You can Tribute 2 other \"Sacred Beast\" monsters;</b> DESTROY as many monsters your opponent controls as possible, and if you do, this card gains 1000 ATK for each card destroyed.",
-                "originalPosition": 25032,
+                "originalPosition": 25072,
                 "trailingText": ""
             }
         ],
@@ -229391,17 +229757,17 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | <b>You can reveal this card in your hand;</b> DISCARD 1 card, and if you do, Special Summon 1 \"Sacred Beast\" monster from your hand in Defense Position, except a Level 8 monster.",
-                "originalPosition": 25033,
+                "originalPosition": 25073,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can DISCARD 1 card;</b> Special Summon 1 \"Sacred Beast\" monster from your hand or GY in Defense Position, except a Level 8 monster or the discarded card.",
-                "originalPosition": 25034,
+                "originalPosition": 25074,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | <b>You can BANISH this card from your GY;</b> Special Summon 1 \"Sacred Beast\" monster from your GY in Defense Position, except a Level 8 monster.",
-                "originalPosition": 25035,
+                "originalPosition": 25075,
                 "trailingText": ""
             }
         ],
@@ -229413,17 +229779,17 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If this card is Normal or Special Summoned: You can place 1 \"Sacred Beast\" Field Spell or 1 \"Sacred Beast\" Continuous Spell/Trap from your Deck, face-up on your field.",
-                "originalPosition": 25036,
+                "originalPosition": 25076,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If you control another \"Sacred Beast\" monster: You can Special Summon 2 \"Martyr of the Sacred Beasts\" from your hand, Deck, and/or GY.",
-                "originalPosition": 25037,
+                "originalPosition": 25077,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ OPP'S END PHASE | HOPT | If you have this card and a Level 10 \"Sacred Beast\" monster in your GY: You can add this card to your hand.",
-                "originalPosition": 25038,
+                "originalPosition": 25078,
                 "trailingText": ""
             }
         ],
@@ -229435,12 +229801,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | QUICK | During the turn a card(s) was destroyed by your \"Blitzclique\" card effect: <b>You can reveal this card in your hand;</b> Special Summon up to 3 Thunder monsters from your hand, then you can DESTROY up to that many cards on the field, also for the rest of this turn, you cannot Special Summon Effect Monsters, except from the hand.",
-                "originalPosition": 25039,
+                "originalPosition": 25079,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | QUICK | When a monster effect is activated, except in the hand: <b>You can BOUNCE 1 other Thunder monster you control;</b> NEGATE the activation, and if you do, DESTROY that monster.",
-                "originalPosition": 25040,
+                "originalPosition": 25080,
                 "trailingText": ""
             }
         ],
@@ -229452,12 +229818,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | <b>You can reveal this card in your hand, then target 1 monster on the field;</b> DESTROY it, and if you do, Special Summon 1 Thunder monster from your hand, also for the rest of this turn, you cannot Special Summon Effect Monsters, except from the hand.",
-                "originalPosition": 25041,
+                "originalPosition": 25081,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If another card(s) is destroyed by card effect, while this card is in the Monster Zone (except during the Damage Step): You can SEARCH 1 \"Blitzclique\" monster except \"Surge Blitzclique\".",
-                "originalPosition": 25042,
+                "originalPosition": 25082,
                 "trailingText": ""
             }
         ],
@@ -229469,12 +229835,12 @@
         "effects": [
             {
                 "mainEffect": "① OPP'S TURN | HOPT | QUICK | When your opponent activates a monster effect on the field: <b>You can reveal this card in your hand;</b> DESTROY that monster, and if you do, Special Summon 1 Thunder monster from your hand, also for the rest of this turn, you cannot Special Summon Effect Monsters, except from the hand.",
-                "originalPosition": 25043,
+                "originalPosition": 25083,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If another card(s) is destroyed by card effect, while this card is in the Monster Zone (except during the Damage Step): You can send 1 \"Blitzclique\" Spell/Trap from your Deck to the GY.",
-                "originalPosition": 25044,
+                "originalPosition": 25084,
                 "trailingText": ""
             }
         ],
@@ -229486,12 +229852,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | <b>You can reveal this card in your hand, then target 1 Spell/Trap on the field;</b> DESTROY it, and if you do, Special Summon 1 Thunder monster from your hand, also for the rest of this turn, you cannot Special Summon Effect Monsters, except from the hand.",
-                "originalPosition": 25045,
+                "originalPosition": 25085,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If another card(s) is destroyed by card effect, while this card is in the Monster Zone (except during the Damage Step): You can SEARCH 1 \"Blitzclique\" Spell or 1 \"Hideout in the Sky, Coulomb\".",
-                "originalPosition": 25046,
+                "originalPosition": 25086,
                 "trailingText": ""
             }
         ],
@@ -229503,12 +229869,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If this card is added to your hand, except by DRAWING it: <b>You can reveal this card, then target 1 card on the field;</b> DESTROY it, and if you do, Special Summon 1 Thunder monster from your hand, also for the rest of this turn, you cannot Special Summon Effect Monsters, except from the hand.",
-                "originalPosition": 25047,
+                "originalPosition": 25087,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If another card(s) is destroyed by card effect, while this card is in the Monster Zone (except during the Damage Step): You can SEARCH 1 \"Blitzclique\" Trap.",
-                "originalPosition": 25048,
+                "originalPosition": 25088,
                 "trailingText": ""
             }
         ],
@@ -229520,12 +229886,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If this card is in your hand: <b>You can target 1 Spellcaster monster or 1 Fusion Monster on the field;</b> Special Summon this card, and if you do, the targeted monster gains 1000 ATK until the end of this turn.",
-                "originalPosition": 25049,
+                "originalPosition": 25089,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is Normal or Special Summoned, or flipped face-up: <b>You can BANISH 1 \"Invoked\" monster from your Extra Deck;</b> SEARCH 1 \"Invocation\", or 1 Spell that mentions it.",
-                "originalPosition": 25050,
+                "originalPosition": 25090,
                 "trailingText": ""
             }
         ],
@@ -229537,12 +229903,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | <b>You can BANISH this card from your hand or field;</b> SEARCH 1 \"Aleister\" monster then if this effect was activated on the field, immediately after this effect resolves, you can Normal Summon 1 Spellcaster monster.",
-                "originalPosition": 25051,
+                "originalPosition": 25091,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If a face-up Fusion Monster(s) you control is sent to the GY, except by battle, while this card is in your GY (except during the Damage Step): You can Special Summon this card, then you can Fusion Summon 1 \"Invoked\" monster from your Extra Deck, using monsters from your hand or field.",
-                "originalPosition": 25052,
+                "originalPosition": 25092,
                 "trailingText": ""
             }
         ],
@@ -229554,17 +229920,17 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If you have an \"Aleister\" monster in your field or GY: You can Special Summon this card from your hand.",
-                "originalPosition": 25053,
+                "originalPosition": 25093,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is Special Summoned: You can Set 1 \"Invocation\", or 1 Spell that mentions it, from your Deck.",
-                "originalPosition": 25054,
+                "originalPosition": 25094,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | QUICK | When your opponent activates a card or effect in response to your Fusion Monster's effect activation: You can BANISH this card you control, and if you do, NEGATE that opponent's effect, and if you do that, BANISH it.",
-                "originalPosition": 25055,
+                "originalPosition": 25095,
                 "trailingText": ""
             }
         ],
@@ -229576,17 +229942,17 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If this card is in your hand: <b>You can reveal 1 other \"The Phantom Knights\" card in your hand;</b> Special Summon this card.",
-                "originalPosition": 25056,
+                "originalPosition": 25096,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is Normal or Special Summoned: You can SEARCH 1 \"The Phantom Knights\" monster.",
-                "originalPosition": 25057,
+                "originalPosition": 25097,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | <b>You can BANISH this card from your GY, then target 1 Xyz Monster you control;</b> this turn, you can use that face-up Xyz Monster as material for an Xyz Summon using its Rank as if it were a Level.",
-                "originalPosition": 25058,
+                "originalPosition": 25098,
                 "trailingText": ""
             }
         ],
@@ -229598,17 +229964,17 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If you control no monsters, you can Special Summon this card (from your hand).",
-                "originalPosition": 25059,
+                "originalPosition": 25099,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is Normal or Special Summoned: You can Set 1 \"The Phantom Knights\" Spell/Trap from your Deck.",
-                "originalPosition": 25060,
+                "originalPosition": 25100,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | <b>You can BANISH this card from your GY, then target up to 2 Level/Rank 3 DARK monsters you control;</b> increase their Levels/Ranks by 1.",
-                "originalPosition": 25061,
+                "originalPosition": 25101,
                 "trailingText": ""
             }
         ],
@@ -229620,12 +229986,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If this card is Normal or Special Summoned: You can SEARCH 1 \"S-Force\" monster except \"S-Force Signify\", then if your opponent controls a monster in this card's column, you can DRAW 1 card.",
-                "originalPosition": 25062,
+                "originalPosition": 25102,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If your opponent activates a monster effect in the same column as a monster you control (except during the Damage Step): You can make all \"S-Force\" monsters you control gain 1000 ATK.",
-                "originalPosition": 25063,
+                "originalPosition": 25103,
                 "trailingText": ""
             }
         ],
@@ -229636,18 +230002,35 @@
     {
         "effects": [
             {
+                "mainEffect": "\n\n① If your opponent Normal or Special Summons a monster(s) (except during the Damage Step): You can Special Summon this card from your hand, then you can Fusion Summon 1 \"Melffy\" Fusion Monster from your Extra Deck, using monsters from your hand or field.",
+                "originalPosition": 25104,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② If this card is Normal or Special Summoned: You can SEARCH 1 \"Melffy\" monster then if you added a Normal Monster, you can Special Summon any number of Beast monsters from your hand.",
+                "originalPosition": 25105,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "HOPT | You can use ONE of —",
+        "name": "Melffy Rabbys",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "① HOPT | <b>You can reveal this card and 1 Spell/Trap in your hand;</b> until the end of the next turn, neither player can activate cards or effects in response to the activation of cards, or effects of cards, with the revealed Spell/Trap's name.",
-                "originalPosition": 25064,
+                "originalPosition": 25106,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is sent from the hand or field to the GY by a Spell/Trap effect: You can Special Summon this card.",
-                "originalPosition": 25065,
+                "originalPosition": 25107,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | If this card is Special Summoned from the GY: You can take control of 1 monster your opponent controls with the highest ATK (your choice, if tied).",
-                "originalPosition": 25066,
+                "originalPosition": 25108,
                 "trailingText": ""
             }
         ],
@@ -229659,17 +230042,17 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | You can Special Summon this card (from your hand) by returning 1 or 2 monsters you control to the hand.",
-                "originalPosition": 25067,
+                "originalPosition": 25109,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is Special Summoned: <b>You can reveal any number of monsters in your hand with different Levels, then target that many face-up cards your opponent controls;</b> NEGATE their effects.",
-                "originalPosition": 25068,
+                "originalPosition": 25110,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | If this card on the field is destroyed by card effect and sent to the GY: You can add this card to your hand.",
-                "originalPosition": 25069,
+                "originalPosition": 25111,
                 "trailingText": ""
             }
         ],
@@ -229681,7 +230064,7 @@
         "effects": [
             {
                 "mainEffect": "HOPT | If this card is in your hand: You can reveal 1 Fusion Monster in your Extra Deck and BANISH 1 material whose name is mentioned on it from your Deck, then Special Summon this card, and if you do, this card's name can be treated as the banished monster's, if used as Fusion Material this turn.",
-                "originalPosition": 25070,
+                "originalPosition": 25112,
                 "trailingText": ""
             }
         ],
@@ -229693,12 +230076,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If this card is in your hand: <b>You can target 1 Pendulum Monster you control;</b> place that Pendulum Monster in your Pendulum Zone (neither player can activate its Pendulum Effects this turn), and if you do, Special Summon this card.",
-                "originalPosition": 25071,
+                "originalPosition": 25113,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | QUICK | <b>You can Tribute this card, then target 1 card in your Pendulum Zone;</b> it cannot be destroyed by your opponent's card effects this turn.",
-                "originalPosition": 25072,
+                "originalPosition": 25114,
                 "trailingText": "\n\n[Pendulum Effect]"
             }
         ],
@@ -229707,7 +230090,7 @@
         "pendulumEffects": [
             {
                 "mainEffect": "\nHOPT | If a Pendulum Monster(s) you control would be destroyed by an opponent's card effect, you can DESTROY this card instead of 1 of those Pendulum Monsters.",
-                "originalPosition": 25073,
+                "originalPosition": 25115,
                 "trailingText": ""
             }
         ]
@@ -229716,12 +230099,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | <b>You can Tribute this card, then reveal 1 Machine monster in your hand;</b> SEARCH 1 Machine monster with a different Attribute then if you added a monster with 1200 or less ATK, you can Special Summon 1 Machine monster from your hand.",
-                "originalPosition": 25074,
+                "originalPosition": 25116,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If a monster(s) in your possession is destroyed by card effect, while this card is in your GY (except during the Damage Step): <b>You can BANISH this card;</b> DESTROY 1 card on the field.",
-                "originalPosition": 25075,
+                "originalPosition": 25117,
                 "trailingText": ""
             }
         ],
@@ -229732,18 +230115,62 @@
     {
         "effects": [
             {
+                "mainEffect": "\n\n① Unaffected by your opponent's activated effects, unless they target this card, also Spells/Traps you control cannot be destroyed, or banished, by your opponent's card effects.",
+                "originalPosition": 25119,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If this card is Special Summoned: You can add 1 Spell from your GY to your hand.",
+                "originalPosition": 25118,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n③ HOPT | <b>You can target 1 card your opponent controls;</b> BANISH it face-down.",
+                "originalPosition": 25120,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "You can Ritual Summon this card with \"Light and Darkness Ritual\".",
+        "name": "Magician of Dark Chaos - Black Chaos",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "\n\n① Unaffected by your opponent's activated effects, unless they target this card, also cannot be destroyed by battle.",
+                "originalPosition": 25122,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If this card is Special Summoned: <b>You can target 1 card your opponent controls;</b> BANISH it.",
+                "originalPosition": 25121,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n③ HOPT | When this card DESTROYS an opponent's monster by battle: You can make this card gain 1500 ATK, and if you do, it can make a second attack in a row.",
+                "originalPosition": 25123,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "You can Ritual Summon this card with \"Light and Darkness Ritual\".",
+        "name": "Black Luster Soldier - Soldier of Light and Darkness",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "",
-                "originalPosition": 25078,
+                "originalPosition": 25126,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n① The first two times this card on the field would be destroyed by card effect each turn, it is not destroyed.",
-                "originalPosition": 25076,
+                "originalPosition": 25124,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② QUICK | Once per Chain, up to thrice per turn: <b>You can target 1 face-up monster your opponent controls;</b> NEGATE its effects (until the end of this turn), then you can gain LP equal to half that monster's ATK.",
-                "originalPosition": 25077,
+                "originalPosition": 25125,
                 "trailingText": ""
             }
         ],
@@ -229755,12 +230182,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① MAIN PHASE | HOPT | QUICK | <b>You can target 1 Level 6 or lower monster in either GY;</b> Special Summon it to your field in Defense Position, but NEGATE its effects.",
-                "originalPosition": 25079,
+                "originalPosition": 25127,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is in your GY: You can Fusion Summon 1 \"Invoked\" Fusion Monster from your Extra Deck, by BANISHING this card from your GY and monsters from your field or GY as material.",
-                "originalPosition": 25080,
+                "originalPosition": 25128,
                 "trailingText": ""
             }
         ],
@@ -229772,12 +230199,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | If this card is Special Summoned: You can SEARCH 1 \"Virakam, the Divine Spirit of Artifice\" or 1 \"Gamma Summon\" then you can BANISH 1 monster from either GY.",
-                "originalPosition": 25081,
+                "originalPosition": 25129,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can BANISH this card from your GY, then target 1 Fusion Monster you control;</b> monsters your opponent currently controls lose ATK equal to the targeted monster's ATK, until the end of this turn.",
-                "originalPosition": 25082,
+                "originalPosition": 25130,
                 "trailingText": ""
             }
         ],
@@ -229789,17 +230216,17 @@
         "effects": [
             {
                 "mainEffect": "\n\n① While this card is in the Main Monster Zone, your opponent's monsters cannot target monsters for attacks, except this one.",
-                "originalPosition": 25083,
+                "originalPosition": 25131,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② While this card is in the Extra Monster Zone, any monster sent to your opponent's GY is banished instead.",
-                "originalPosition": 25084,
+                "originalPosition": 25132,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | <b>You can BANISH this card from your GY, then target 1 Fusion Monster you control;</b> it can attack directly this turn.",
-                "originalPosition": 25085,
+                "originalPosition": 25133,
                 "trailingText": ""
             }
         ],
@@ -229811,12 +230238,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① If this card is Fusion Summoned: You can BANISH cards from the field and/or GYs, up to the number of monsters used as material, then if you used 3 or more materials, you can look at your opponent's Extra Deck and BANISH up to 3 cards from it.",
-                "originalPosition": 25086,
+                "originalPosition": 25134,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② QUICK | <b>You can declare 1 Attribute;</b> all other monsters on the field become that Attribute until the end of this turn.",
-                "originalPosition": 25087,
+                "originalPosition": 25135,
                 "trailingText": ""
             }
         ],
@@ -229827,13 +230254,30 @@
     {
         "effects": [
             {
+                "mainEffect": "\n\n① HOPT | If this card is Fusion Summoned: <b>You can target an equal number of \"Melffy\" cards you control and cards your opponent controls;</b> BOUNCE them.",
+                "originalPosition": 25136,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If your opponent Normal or Special Summons a monster(s) (except during the Damage Step), or if an opponent's monster targets this card for an attack: <b>You can target 1 Beast monster in your GY;</b> reduce this card's Level by exactly 2, and if you do, Special Summon that target.",
+                "originalPosition": 25137,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "1 \"Melffy\" monster + 1 Beast monster",
+        "name": "Melffys' Joyful Surprise",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "\n\n① While this card is in the center Main Monster Zone, neither player can declare attacks, except with monsters in their center Main Monster Zones.",
-                "originalPosition": 25088,
+                "originalPosition": 25138,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② MAIN PHASE | HOPT | QUICK | If this card is in the center Main Monster Zone: You can return this card to the Extra Deck, and if you do, Special Summon up to 1 \"Elfnote\" monster each from your hand, Deck, and GY.",
-                "originalPosition": 25089,
+                "originalPosition": 25139,
                 "trailingText": ""
             }
         ],
@@ -229845,12 +230289,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | If this card is Synchro Summoned: You can SEARCH 1 Level 8 or higher monster with 0 ATK.",
-                "originalPosition": 25090,
+                "originalPosition": 25140,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can target 1 monster with 0 ATK in your GY;</b> Special Summon it, but NEGATE its effects, also it cannot be used as material for a Fusion, Synchro, Xyz, or Link Summon.",
-                "originalPosition": 25091,
+                "originalPosition": 25141,
                 "trailingText": ""
             }
         ],
@@ -229862,17 +230306,17 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | <b>You can detach 1 material from this card;</b> Special Summon 1 \"The Phantom Knights\" monster from your Deck.",
-                "originalPosition": 25092,
+                "originalPosition": 25142,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If you Xyz Summon an \"Xyz Dragon\" monster, while this card is in your Monster Zone (except during the Damage Step): You can SEARCH 1 \"Rank-Up-Magic\" Spell.",
-                "originalPosition": 25093,
+                "originalPosition": 25143,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | If this card is destroyed: You can add 1 of your banished \"The Phantom Knights\" cards to your hand, except Xyz Monsters.",
-                "originalPosition": 25094,
+                "originalPosition": 25144,
                 "trailingText": ""
             }
         ],
@@ -229883,13 +230327,35 @@
     {
         "effects": [
             {
+                "mainEffect": "\n\n① If this card is Special Summoned: You can SEARCH 1 \"Melffy\" Spell/Trap (from DECK or GY).",
+                "originalPosition": 25145,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② Gains ATK equal to the combined ATK and DEF of \"Melffy\" monsters attached to it.",
+                "originalPosition": 25146,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n③ <b>You can detach 5 materials from this card;</b> BOUNCE all cards your opponent controls.",
+                "originalPosition": 25147,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "3+ Level 2 Beast monsters\n\nOnce per turn, you can also Xyz Summon \"Melffy Godmommy\" by using \"Melffy Mommy\" you control (transfer its materials).",
+        "name": "Melffy Godmommy",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "\n\n① HOPT | If this card is Link Summoned, and you have a \"Power Patron\" monster in your GY: You can SEARCH 1 \"Theorealize\" card.",
-                "originalPosition": 25095,
+                "originalPosition": 25148,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② MAIN PHASE | HOPT | QUICK | If you control another DARK Fairy monster, you can: Immediately after this effect resolves, Link Summon 1 Link Monster using materials you control, including this card.",
-                "originalPosition": 25096,
+                "originalPosition": 25149,
                 "trailingText": ""
             }
         ],
@@ -229901,12 +230367,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | If this card is Special Summoned: You can SEARCH 1 \"S-Force\" Spell/Trap.",
-                "originalPosition": 25097,
+                "originalPosition": 25150,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | QUICK | <b>You can BANISH this card you control and 1 \"S-Force\" card in your hand;</b> Special Summon 1 \"S-Force\" monster from your Deck/Extra Deck, except \"S-Force Nightcatcher\".",
-                "originalPosition": 25098,
+                "originalPosition": 25151,
                 "trailingText": ""
             }
         ],
@@ -229918,12 +230384,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① While your opponent controls a monster in this card's column, they cannot target this card with card effects, nor Special Summon by an activated monster effect.",
-                "originalPosition": 25099,
+                "originalPosition": 25152,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | QUICK | <b>You can target 1 monster on the field;</b> move it to another Main Monster Zone on its controller's field.",
-                "originalPosition": 25100,
+                "originalPosition": 25153,
                 "trailingText": ""
             }
         ],
@@ -229935,22 +230401,22 @@
         "effects": [
             {
                 "mainEffect": "",
-                "originalPosition": 25103,
+                "originalPosition": 25156,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25104,
+                "originalPosition": 25157,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n① Your Tribute Summoned monsters can make a second attack during each Battle Phase.",
-                "originalPosition": 25101,
+                "originalPosition": 25154,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② If this card is Tributed: <b>You can activate 1 of these effects (but you can only use each effect of \"Clown Crew Dristy\" once per turn);</b> \n● Return all Link Monsters from the field and the GYs to the Extra Deck.\n● Each player with a hand shuffles their entire hand into the Deck, then DRAWS the same number of cards they shuffled into the Deck.",
-                "originalPosition": 25102,
+                "originalPosition": 25155,
                 "trailingText": ""
             }
         ],
@@ -229961,13 +230427,76 @@
     {
         "effects": [
             {
+                "mainEffect": "\n\n① If this card is Link Summoned: You can send 1 monster from your Deck to the GY, or if all materials used for its Link Summon were monsters you controlled, you can send 1 monster from your Extra Deck instead.",
+                "originalPosition": 25158,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② During your next Standby Phase after this card was sent from the field to the GY: You can add 1 monster from your GY to your hand.",
+                "originalPosition": 25159,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "2+ Effect Monsters\n\nYou can also use 1 monster in your hand as material to Link Summon this card. You can only use each of the following effects of \"Zenna's Deceiving Doll Maidens\" once per turn.",
+        "name": "Zenna's Deceiving Doll Maidens",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "① This card can be used to Ritual Summon \"Magician of Dark Chaos - Black Chaos\" or \"Black Luster Soldier - Soldier of Light and Darkness\". You must also Tribute monsters from your hand or field, and/or BANISH monsters from your GY, whose total Levels equal or exceed its Level.",
+                "originalPosition": 25160,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If this card is in your GY: You can add this card and 1 card that mentions \"Light and Darkness Ritual\" from your GY to your hand.",
+                "originalPosition": 25161,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Light and Darkness Ritual",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "① When your opponent activates a card or effect that targets another card(s) you control: BOUNCE 1 of your targeted cards (if face-down, reveal it), and if you do, DESTROY 1 card on the field, then you can Special Summon 1 monster from your hand that mentions \"Light and Darkness Ritual\" with a different name than the card bounced, ignoring its Summoning conditions.",
+                "originalPosition": 25162,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② If this card in its owner's possession is destroyed by an opponent's card: You can Special Summon 1 Ritual Monster that mentions \"Light and Darkness Ritual\" from your hand or Deck.",
+                "originalPosition": 25163,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Chaos Mystic Box",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "When your opponent activates a monster effect, or a Normal Spell/Trap Card: Choose 3 Spells/Traps with different names from your Deck and 1 monster in your Main Monster Zone that mentions \"Light and Darkness Ritual\". Special Summon the Spells/Traps as Normal Monsters (Spellcaster/DARK/Level 8/ATK 0/DEF 0) in face-down Defense Position (their names become \"Chaos Magical Hats\" even while face-down), Set the chosen monster if it is face-up, and shuffle them on the field. Then your opponent's activated effect becomes \"DESTROY 1 monster your opponent controls in face-down Defense Position\".",
+                "originalPosition": 25164,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Chaos Magical Hats",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "① HOPT | SEARCH 3 \"Sacred Beast\" monsters with different names then DISCARD 2 cards.",
-                "originalPosition": 25105,
+                "originalPosition": 25165,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is in your GY, except the turn it was sent there: <b>You can BANISH it;</b> SEARCH 1 Level 10 Pyro, Thunder, or Fiend monster that cannot be Normal Summoned/Set.",
-                "originalPosition": 25106,
+                "originalPosition": 25166,
                 "trailingText": ""
             }
         ],
@@ -229979,12 +230508,12 @@
         "effects": [
             {
                 "mainEffect": "① Up to thrice per turn, during your Main Phase: You can send 3 other cards of the same type (Monster, Spell, or Trap) from your hand and/or face-up field to the GY, then you can Special Summon 1 \"Sacred Beast\" monster from your hand, Deck, GY, or BANISHment, and if you do, it is unaffected by your opponent's activated Spell/Trap effects.",
-                "originalPosition": 25107,
+                "originalPosition": 25167,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If you control a \"Sacred Beast\" monster whose original Level is 10: You can DRAW 2 cards.",
-                "originalPosition": 25108,
+                "originalPosition": 25168,
                 "trailingText": ""
             }
         ],
@@ -229996,12 +230525,12 @@
         "effects": [
             {
                 "mainEffect": "① YOUR MAIN PHASE | HOPT | You can place 2 \"Sacred Beasts Thunderclap\" from your hand, Deck, and/or GY, face-up on your field, then you can reveal 1 Level 10 \"Sacred Beast\" monster in your hand, then place 1 \"Fallen Paradise of the Sacred Beasts\" from your Deck, face-up in your Field Zone.",
-                "originalPosition": 25109,
+                "originalPosition": 25169,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② OPP'S END PHASE | HOPT | If this card is in your GY: You can add this card to your hand.",
-                "originalPosition": 25110,
+                "originalPosition": 25170,
                 "trailingText": ""
             }
         ],
@@ -230013,17 +230542,17 @@
         "effects": [
             {
                 "mainEffect": "① Monsters you control that were Normal or Special Summoned from the hand gain 500 ATK/DEF.",
-                "originalPosition": 25111,
+                "originalPosition": 25171,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② YOUR MAIN PHASE | HOPT | You can Special Summon 1 \"Mech Beast Token\" (Machine/EARTH/Level 6/ATK 2000/DEF 2000) to your opponent's field, and if you do, SEARCH 1 \"Blitzclique\" monster.",
-                "originalPosition": 25112,
+                "originalPosition": 25172,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | If a card(s) is destroyed by your \"Blitzclique\" card's effect, while this card is in your GY (except during the Damage Step): You can add this card to your hand.",
-                "originalPosition": 25113,
+                "originalPosition": 25173,
                 "trailingText": ""
             }
         ],
@@ -230035,22 +230564,22 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | <b>Activate 1 of these effects;</b> \n● Place 1 \"Blitzclique\" Continuous Trap from your Deck, face-up on your field.\n● BOUNCE 1 Thunder monster you control, then target 1 card on the field; DESTROY it.",
-                "originalPosition": 25114,
+                "originalPosition": 25174,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25116,
+                "originalPosition": 25176,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25117,
+                "originalPosition": 25177,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If a card(s) is destroyed by your \"Blitzclique\" card's effect, while this card is in your GY (except during the Damage Step): You can add this card to your hand.",
-                "originalPosition": 25115,
+                "originalPosition": 25175,
                 "trailingText": ""
             }
         ],
@@ -230062,17 +230591,17 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If a card(s) is destroyed by your \"Blitzclique\" card's effect (except during the Damage Step): <b>You can target 1 Thunder monster in your GY;</b> add it to your hand.",
-                "originalPosition": 25118,
+                "originalPosition": 25178,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② YOUR MAIN PHASE | HOPT | You can Special Summon 1 Thunder monster from your hand, then DESTROY this card.",
-                "originalPosition": 25119,
+                "originalPosition": 25179,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | If a card(s) is destroyed by your \"Blitzclique\" card's effect, while this card is in your GY (except during the Damage Step): You can add this card to your hand.",
-                "originalPosition": 25120,
+                "originalPosition": 25180,
                 "trailingText": ""
             }
         ],
@@ -230084,12 +230613,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | Fusion Summon 1 Fusion Monster from your Extra Deck, using monsters you control. If Summoning an \"Invoked\" Fusion Monster this way, you can also return monsters from any BANISHment to the GY as material.",
-                "originalPosition": 25121,
+                "originalPosition": 25181,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② YOUR MAIN PHASE | HOPT | If this card is in your GY: <b>You can target 1 \"Aleister\" monster or \"Invocation\" in your GY;</b> shuffle this card into the Deck, and if you do, add that target to your hand.",
-                "originalPosition": 25122,
+                "originalPosition": 25182,
                 "trailingText": ""
             }
         ],
@@ -230101,7 +230630,7 @@
         "effects": [
             {
                 "mainEffect": "\n\n<b>Activate 1 of these effects, but you cannot declare attacks for the rest of this turn, except with Fusion Monsters;</b> \n● Special Summon 1 \"Aiwass, Divine Spirit of the Law\" from your Deck or GY.\n● Take 1 \"Aleister\" monster from your Deck, and either send it to the GY or BANISH it.\n● Look at 3 random face-down cards in your opponent's Extra Deck, and if you do, BANISH 1 of them.",
-                "originalPosition": 25123,
+                "originalPosition": 25183,
                 "trailingText": ""
             }
         ],
@@ -230110,17 +230639,17 @@
         "pendulumEffects": [
             {
                 "mainEffect": "",
-                "originalPosition": 25124,
+                "originalPosition": 25184,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25125,
+                "originalPosition": 25185,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25126,
+                "originalPosition": 25186,
                 "trailingText": ""
             }
         ]
@@ -230129,12 +230658,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | Show 1 \"Nerva the Power Patron of Creation\", 1 \"Jupiter the Power Patron of Destruction\", and 1 \"Junora the Power Patron of Tuning\" from your Extra Deck, face-up Monster Zone, and/or GY, and if you do, your opponent cannot activate cards or effects in response to the activation of your \"Power Patron\" monster effects this turn.",
-                "originalPosition": 25127,
+                "originalPosition": 25187,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If you would BANISH the top card(s) of your Deck to activate the effect of a \"Power Patron\" monster you control, you can BANISH this card from your GY instead.",
-                "originalPosition": 25128,
+                "originalPosition": 25188,
                 "trailingText": ""
             }
         ],
@@ -230146,12 +230675,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① If you control an \"Artmage\", \"DoomZ\", or \"Elfnote\" card: You can Special Summon 1 \"Medius the Pure\" from your hand or Deck. Your opponent cannot activate cards or effects when that monster is Special Summoned.",
-                "originalPosition": 25129,
+                "originalPosition": 25189,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② <b>You can BANISH this card from your GY, then target 1 Fusion, Synchro, or Xyz Monster in your GY;</b> Special Summon it to your zone a Link Monster points to.",
-                "originalPosition": 25130,
+                "originalPosition": 25190,
                 "trailingText": ""
             }
         ],
@@ -230163,7 +230692,7 @@
         "effects": [
             {
                 "mainEffect": "\n\n<b>Target 1 \"The Phantom Knights\" or \"Xyz Dragon\" monster in your GY or BANISHment;</b> Special Summon it, but NEGATE its effects, then apply the following effect.\n● Choose 1 DARK Xyz Monster you control, and Special Summon from your Extra Deck, 1 \"The Phantom Knights\" or \"Xyz Dragon\" Xyz Monster that is 1 Rank higher than that monster, by using it as material (this is treated as an Xyz Summon, transfer its materials).",
-                "originalPosition": 25131,
+                "originalPosition": 25191,
                 "trailingText": ""
             }
         ],
@@ -230172,7 +230701,7 @@
         "pendulumEffects": [
             {
                 "mainEffect": "",
-                "originalPosition": 25132,
+                "originalPosition": 25192,
                 "trailingText": ""
             }
         ]
@@ -230181,12 +230710,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | Special Summon 1 \"S-Force\" monster from your hand, GY, or BANISHment, but BANISH it when it leaves the field.",
-                "originalPosition": 25133,
+                "originalPosition": 25193,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If another card is banished, while this card is in your GY (except during the Damage Step): <b>You can BANISH this card;</b> take 2 \"S-Force\" cards from your Deck, except \"S-Force Origin\", BANISH 1 of them, and send the other to the GY.",
-                "originalPosition": 25134,
+                "originalPosition": 25194,
                 "trailingText": ""
             }
         ],
@@ -230197,13 +230726,30 @@
     {
         "effects": [
             {
+                "mainEffect": "① Add up to 4 \"Melffy\" monsters with different names from your Deck to your hand, then it becomes the End Phase of this turn.",
+                "originalPosition": 25195,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | <b>You can BANISH this card from your GY, then target 2 \"Melffy\" cards in your GY, except \"Melffy Footsteps\";</b> add 1 of them to your hand, and if you do, place the other on the bottom of your Deck.",
+                "originalPosition": 25196,
+                "trailingText": "\n\nYou cannot Special Summon the turn you activate this card, except \"Melffy\" monsters."
+            }
+        ],
+        "leadingText": "",
+        "name": "Melffy Footsteps",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "\n\n① <b>BANISH any number of Spellcaster monsters and/or Spells from your GY;</b> monsters you control gain 200 ATK x the number banished, and if they do, you gain 400 LP x the number banished.",
-                "originalPosition": 25135,
+                "originalPosition": 25197,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② YOUR MAIN PHASE | <b>You can BANISH this card from your GY;</b> Special Summon any number of Spellcaster monsters with different Attributes from your hand.",
-                "originalPosition": 25136,
+                "originalPosition": 25198,
                 "trailingText": ""
             }
         ],
@@ -230215,7 +230761,7 @@
         "effects": [
             {
                 "mainEffect": "DRAW cards equal to the number of cards your opponent controls, then if you drew 2 or more cards, place cards from your hand on the bottom of the Deck in any order, equal to the number you drew -1. For the rest of this turn after this card resolves, you cannot activate \"Pot of Sloth\".",
-                "originalPosition": 25137,
+                "originalPosition": 25199,
                 "trailingText": ""
             }
         ],
@@ -230227,12 +230773,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | Reveal 1 Ritual Spell from your hand or Deck, and if you do, SEARCH 1 monster that mentions that Spell's name.",
-                "originalPosition": 25138,
+                "originalPosition": 25200,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If a face-up Ritual Monster(s) you control leaves the field by card effect while this card is in your GY, and you do not control any face-up monsters, other than Ritual Monsters (except during the Damage Step): You can add this card from your GY to your hand.",
-                "originalPosition": 25139,
+                "originalPosition": 25201,
                 "trailingText": ""
             }
         ],
@@ -230244,17 +230790,17 @@
         "effects": [
             {
                 "mainEffect": "① OPT | You can place Season Counters on this card equal to the number of your opponent's unused Main Monster Zones.",
-                "originalPosition": 25140,
+                "originalPosition": 25202,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② OPT | When your monster declares an attack: You can inflict damage to your opponent equal to the total number of Season Counters on this card and \"Spring\" in your GY x 400.",
-                "originalPosition": 25141,
+                "originalPosition": 25203,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ OPP'S END PHASE | OPT | You can take 1 Field Spell from your hand or Deck that you can place a Season Counter on, and place it face-up on your field (but neither player can activate its effects this turn), and if you do, place all Season Counters on this card on that card.",
-                "originalPosition": 25142,
+                "originalPosition": 25204,
                 "trailingText": ""
             }
         ],
@@ -230265,13 +230811,30 @@
     {
         "effects": [
             {
+                "mainEffect": "① HOPT | During either player's turn: You can SEARCH 1 monster that mentions \"Light and Darkness Ritual\" then DISCARD 1 card.",
+                "originalPosition": 25205,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② When your opponent activates a card or effect: <b>You can BOUNCE 1 Level 7 or higher monster you control;</b> Special Summon 1 monster that mentions \"Light and Darkness Ritual\" from your hand, with a different name than the returned monster, ignoring its Summoning conditions.",
+                "originalPosition": 25206,
+                "trailingText": "\n\nYou cannot activate these effects of \"Mind Shuffle\" in the same Chain."
+            }
+        ],
+        "leadingText": "",
+        "name": "Mind Shuffle",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "① HOPT | Special Summon 1 \"Sacred Beast\" monster from your hand or GY in Defense Position, then if you control 2 or more \"Sacred Beast\" monsters whose original Levels are 10, you can NEGATE the effects of 1 face-up card your opponent controls, and if you do, DESTROY it.",
-                "originalPosition": 25143,
+                "originalPosition": 25207,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can BANISH this card from your GY;</b> Fusion Summon 1 \"Phantasm\" Fusion Monster from your Extra Deck, using monsters from your hand or field.",
-                "originalPosition": 25144,
+                "originalPosition": 25208,
                 "trailingText": ""
             }
         ],
@@ -230283,17 +230846,17 @@
         "effects": [
             {
                 "mainEffect": "① <b>You can send 3 face-up \"Abyss of the Sacred Beasts\" you control to the GY, including this card, then target 1 face-up monster your opponent controls;</b> change it to face-down Defense Position.",
-                "originalPosition": 25146,
+                "originalPosition": 25210,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② MAIN PHASE | HOPT | You can place 2 \"Abyss of the Sacred Beasts\" from your hand, Deck, and/or GY, face-up on your field.",
-                "originalPosition": 25145,
+                "originalPosition": 25209,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ OPP'S END PHASE | HOPT | If this card is in your GY: You can place this card on the bottom of the Deck.",
-                "originalPosition": 25147,
+                "originalPosition": 25211,
                 "trailingText": ""
             }
         ],
@@ -230305,17 +230868,17 @@
         "effects": [
             {
                 "mainEffect": "① \"Blitzclique\" monsters you control cannot be destroyed by your opponent's card effects.",
-                "originalPosition": 25148,
+                "originalPosition": 25212,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | When your opponent activates a Spell Card or effect: <b>You can BOUNCE 1 \"Blitzclique\" monster you control;</b> NEGATE that effect, and if you do, DESTROY that card.",
-                "originalPosition": 25149,
+                "originalPosition": 25213,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | <b>You can BANISH this card from your GY, then target 1 \"Blitzclique\" monster in your field or GY;</b> BOUNCE it.",
-                "originalPosition": 25150,
+                "originalPosition": 25214,
                 "trailingText": ""
             }
         ],
@@ -230327,17 +230890,17 @@
         "effects": [
             {
                 "mainEffect": "① Monsters your opponent controls lose 300 ATK/DEF for each Thunder monster you control.",
-                "originalPosition": 25151,
+                "originalPosition": 25215,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can shuffle 1 other \"Blitzclique\" card from your hand or face-up field into the Deck;</b> SEARCH 1 Thunder monster with a different name.",
-                "originalPosition": 25152,
+                "originalPosition": 25216,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | <b>You can BANISH this card from your GY;</b> SEARCH 1 \"Blitzclique\" Spell or \"Hideout in the Sky, Coulomb\".",
-                "originalPosition": 25153,
+                "originalPosition": 25217,
                 "trailingText": ""
             }
         ],
@@ -230349,12 +230912,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | <b>BANISH 1 \"Aleister\" monster or 1 Fusion Monster from your GY;</b> Special Summon 1 \"Invoked\" monster from your Extra Deck, ignoring its Summoning conditions, but BANISH it during the End Phase.",
-                "originalPosition": 25154,
+                "originalPosition": 25218,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If a monster is banished face-up, while this card is in your GY (except during the Damage Step): <b>You can BANISH this card, then target 1 of your banished \"Invoked\" monsters;</b> Special Summon it.",
-                "originalPosition": 25155,
+                "originalPosition": 25219,
                 "trailingText": ""
             }
         ],
@@ -230366,7 +230929,7 @@
         "effects": [
             {
                 "mainEffect": "\n\nSpecial Summon 1 \"Power Patron\" monster from your hand, face-up Extra Deck, or GY, then you can apply these effects in sequence, based on the number of different card types (Fusion, Synchro, or Xyz) you control.\n● 1+: BANISH (face-down) 3 cards from the top of your opponent's Deck.\n● 2+: BANISH (face-down) 1 card your opponent controls.\n● 3: BANISH (face-down) 1 random card from your opponent's hand.",
-                "originalPosition": 25156,
+                "originalPosition": 25220,
                 "trailingText": ""
             }
         ],
@@ -230375,17 +230938,17 @@
         "pendulumEffects": [
             {
                 "mainEffect": "",
-                "originalPosition": 25157,
+                "originalPosition": 25221,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25158,
+                "originalPosition": 25222,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25159,
+                "originalPosition": 25223,
                 "trailingText": ""
             }
         ]
@@ -230394,12 +230957,12 @@
         "effects": [
             {
                 "mainEffect": "① The monster in your center Main Monster Zone cannot be banished by your opponent's card effects.",
-                "originalPosition": 25160,
+                "originalPosition": 25224,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can send 1 other Spell/Trap from your hand or field to the GY, then declare a Level from 1 to 4;</b> Special Summon 1 \"Elfnote Seraphim Token\" (Plant/Tuner/FIRE/ATK 0/DEF 0) with the declared Level. While that Token is in the Monster Zone, the player who Summoned it cannot Special Summon from the Extra Deck, except \"Elfnote\" monsters.",
-                "originalPosition": 25161,
+                "originalPosition": 25225,
                 "trailingText": ""
             }
         ],
@@ -230411,12 +230974,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | Special Summon this card in Defense Position as a Normal Monster (Warrior/DARK/Level 3/ATK 0/DEF 300) (this card is NOT treated as a Trap), then you can change 1 Attack Position monster your opponent controls to Defense Position.",
-                "originalPosition": 25162,
+                "originalPosition": 25226,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can BANISH this card from your GY;</b> immediately after this effect resolves, Xyz Summon 1 DARK Xyz Monster.",
-                "originalPosition": 25163,
+                "originalPosition": 25227,
                 "trailingText": ""
             }
         ],
@@ -230428,12 +230991,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If an \"S-Force\" monster you control would BANISH a card(s) from your hand to activate its effect, you can send 1 \"S-Force\" card from your Deck to the GY instead, except \"S-Force World Sorting\".",
-                "originalPosition": 25164,
+                "originalPosition": 25228,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If another card(s) is banished (except during the Damage Step): <b>You can target 1 card in your opponent's field or GY;</b> BANISH it, then you can move 1 \"S-Force\" monster you control to another of your Main Monster Zones.",
-                "originalPosition": 25165,
+                "originalPosition": 25229,
                 "trailingText": ""
             }
         ],
@@ -230444,13 +231007,30 @@
     {
         "effects": [
             {
+                "mainEffect": "① HOPT | <b>Target 1 \"Melffy\" monster in your field or GY;</b> BOUNCE it, then you can Fusion Summon 1 Beast Fusion Monster from your Extra Deck, using monsters from your hand or field.",
+                "originalPosition": 25230,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If you control a \"Melffy\" Xyz Monster: <b>You can BANISH this card from your GY;</b> for the rest of this turn, \"Melffy\" monsters you control that are Special Summoned from the Extra Deck are unaffected by your opponent's activated effects.",
+                "originalPosition": 25231,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Melffy Playtime Surprise",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "① HOPT | If you control a Tribute Summoned monster: <b>DISCARD any number of cards, then target that many face-up cards on the field;</b> DESTROY them.",
-                "originalPosition": 25166,
+                "originalPosition": 25232,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can BANISH this card from your GY, and Tribute 1 Ritual, Fusion, Synchro, Xyz, Pendulum, or Link Monster from your hand or field;</b> SEARCH 1 \"Clown Crew\" monster with a different original Level/Rank/Link Rating (from DECK or GY).",
-                "originalPosition": 25167,
+                "originalPosition": 25233,
                 "trailingText": ""
             }
         ],
@@ -230462,7 +231042,7 @@
         "effects": [
             {
                 "mainEffect": "When a monster effect is activated on your opponent's field, during a turn your opponent has Special Summoned: DESTROY the monster that activated its effect, then if your opponent controls a card(s) in its adjacent Monster Zones and/or Spell & Trap Zones, DESTROY them.",
-                "originalPosition": 25168,
+                "originalPosition": 25234,
                 "trailingText": ""
             }
         ],
@@ -230474,12 +231054,12 @@
         "effects": [
             {
                 "mainEffect": "① While you control 5 cards in your Spell & Trap Zone, any battle damage a player takes is halved, also once per turn, you can activate 1 Continuous Trap Card the turn it was Set.",
-                "originalPosition": 25169,
+                "originalPosition": 25235,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② STANDBY PHASE | HOPT | You can reveal 5 Continuous Traps from your Deck with different names, your opponent randomly picks 1 for you to Set, and shuffle the rest into the Deck.",
-                "originalPosition": 25170,
+                "originalPosition": 25236,
                 "trailingText": ""
             }
         ],
@@ -230514,18 +231094,62 @@
     {
         "effects": [
             {
+                "mainEffect": "\n\n① Unaffected by your opponent's activated effects, unless they target this card, also Spells/Traps you control cannot be destroyed, or banished, by your opponent's card effects.",
+                "originalPosition": 25238,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If this card is Special Summoned: You can add 1 Spell from your GY to your hand.",
+                "originalPosition": 25237,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n③ HOPT | <b>You can target 1 card your opponent controls;</b> BANISH it face-down.",
+                "originalPosition": 25239,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "You can Ritual Summon this card with \"Light and Darkness Ritual\".",
+        "name": "Magician of Dark Chaos - Black Chaos",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "\n\n① Unaffected by your opponent's activated effects, unless they target this card, also cannot be destroyed by battle.",
+                "originalPosition": 25241,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If this card is Special Summoned: <b>You can target 1 card your opponent controls;</b> BANISH it.",
+                "originalPosition": 25240,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n③ HOPT | When this card DESTROYS an opponent's monster by battle: You can make this card gain 1500 ATK, and if you do, it can make a second attack in a row.",
+                "originalPosition": 25242,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "You can Ritual Summon this card with \"Light and Darkness Ritual\".",
+        "name": "Black Luster Soldier - Soldier of Light and Darkness",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "",
-                "originalPosition": 25173,
+                "originalPosition": 25245,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n① The first two times this card on the field would be destroyed by card effect each turn, it is not destroyed.",
-                "originalPosition": 25171,
+                "originalPosition": 25243,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② QUICK | Once per Chain, up to thrice per turn: <b>You can target 1 face-up monster your opponent controls;</b> NEGATE its effects (until the end of this turn), then you can gain LP equal to half that monster's ATK.",
-                "originalPosition": 25172,
+                "originalPosition": 25244,
                 "trailingText": ""
             }
         ],
@@ -230542,13 +231166,25 @@
     {
         "effects": [
             {
+                "mainEffect": "\n\nSEARCH 1 Ritual Spell and SEARCH 1 Ritual Monster (from DECK or GY) whose name is mentioned on that Ritual Spell.",
+                "originalPosition": 25246,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "HOPT ACTIVATION",
+        "name": "Pre-Preparation of Rites",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "\n\n① HOPT | If another \"Magistus\" monster(s) is Normal or Special Summoned while you control this monster (except during the Damage Step): <b>You can target 1 of those monsters;</b> equip this card you control to it.",
-                "originalPosition": 25174,
+                "originalPosition": 25247,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | While this card is equipped to a monster: You can SEARCH 1 \"Magistus\" monster.",
-                "originalPosition": 25175,
+                "originalPosition": 25248,
                 "trailingText": "\n\nYou can only Special Summon \"Artemis, the Magistus Moon Maiden\" once per turn."
             }
         ],
@@ -230560,12 +231196,12 @@
         "effects": [
             {
                 "mainEffect": "① <b>Activate this card by targeting 1 Effect Monster on the field;</b> NEGATE that face-up monster's effects, that face-up monster cannot attack, also monsters cannot target that face-up monster for attacks. When it leaves the field, DESTROY this card.",
-                "originalPosition": 25176,
+                "originalPosition": 25249,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can BANISH this card from your GY, then target 1 \"The Phantom Knights\" monster in your GY;</b> Special Summon it, but BANISH it when it leaves the field.",
-                "originalPosition": 25177,
+                "originalPosition": 25250,
                 "trailingText": ""
             }
         ],
@@ -230577,12 +231213,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If this card is in your hand: <b>You can target 1 \"Witchcrafter\" card in your GY, except \"Witchcrafter Terracottan\";</b> add it to your hand, and if you do, Special Summon this card, also you cannot Special Summon from the Extra Deck for the rest of this turn, except \"Witchcrafter\" monsters.",
-                "originalPosition": 25178,
+                "originalPosition": 25251,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② YOUR MAIN PHASE | HOPT | You can Fusion Summon 1 \"Witchcrafter\" Fusion Monster from your Extra Deck, using monsters from your hand or field.",
-                "originalPosition": 25179,
+                "originalPosition": 25252,
                 "trailingText": ""
             }
         ],
@@ -230594,12 +231230,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | <b>You can Tribute this card from your hand or field;</b> SEARCH 1 \"Witchcrafter\" Field or Continuous Spell.",
-                "originalPosition": 25180,
+                "originalPosition": 25253,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If a face-up \"Witchcrafter\" monster(s) you control leaves the field by an opponent's card effect, while this card is in your GY (except during the Damage Step): You can Special Summon this card (but BANISH it when it leaves the field), and if you do, Tribute 1 monster your opponent controls.",
-                "originalPosition": 25181,
+                "originalPosition": 25254,
                 "trailingText": ""
             }
         ],
@@ -230611,12 +231247,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | If this card is Fusion Summoned: You can Special Summon up to 3 Level 7 or lower \"Witchcrafter\" monsters with different Attributes from your hand and/or Deck, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Fusion Monsters.",
-                "originalPosition": 25182,
+                "originalPosition": 25255,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② YOUR END PHASE | HOPT | If this card is in your GY: <b>You can reveal 1 Spell in your hand;</b> Special Summon this card in Defense Position.",
-                "originalPosition": 25183,
+                "originalPosition": 25256,
                 "trailingText": ""
             }
         ],
@@ -230628,22 +231264,22 @@
         "effects": [
             {
                 "mainEffect": "",
-                "originalPosition": 25186,
+                "originalPosition": 25259,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25187,
+                "originalPosition": 25260,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n① HOPT | QUICK | During the Main or Battle Phase: <b>You can activate 1 of these effects;</b> \n● SEARCH 1 \"Witchcrafter\" Spell.\n● Reveal 1 \"Witchcrafter\" Normal or Quick-Play Spell in your hand; apply that card's activation effect.",
-                "originalPosition": 25184,
+                "originalPosition": 25257,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② YOUR END PHASE | HOPT | You can return 1 of your banished \"Witchcrafter\" cards to the GY.",
-                "originalPosition": 25185,
+                "originalPosition": 25258,
                 "trailingText": ""
             }
         ],
@@ -230655,22 +231291,22 @@
         "effects": [
             {
                 "mainEffect": "\n\n① <b>Activate 1 of these effects;</b> \n● DESTROY 1 \"Witchcrafter\" monster you control and 1 card your opponent controls.\n● Fusion Summon 1 \"Witchcrafter\" Fusion Monster from your Extra Deck, by shuffling Spellcaster monsters from your GY or BANISHment into the Deck.",
-                "originalPosition": 25188,
+                "originalPosition": 25261,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25190,
+                "originalPosition": 25263,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25191,
+                "originalPosition": 25264,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② YOUR END PHASE | If this card is in your GY and you control a \"Witchcrafter\" monster: You can add this card to your hand.",
-                "originalPosition": 25189,
+                "originalPosition": 25262,
                 "trailingText": ""
             }
         ],
@@ -230682,12 +231318,12 @@
         "effects": [
             {
                 "mainEffect": "① YOUR MAIN PHASE | HOPT | You can SEARCH 1 \"Witchcrafter\" monster then DISCARD 1 card.",
-                "originalPosition": 25192,
+                "originalPosition": 25265,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② YOUR TURN | If a \"Witchcrafter\" monster you control would DISCARD to activate an effect, you can send 1 \"Witchcrafter\" Spell/Trap from your Deck to the GY instead, except \"Witchcrafter Walpurgis\".",
-                "originalPosition": 25193,
+                "originalPosition": 25266,
                 "trailingText": ""
             }
         ],
@@ -230699,12 +231335,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | When a Spell/Trap Card, or monster effect, is activated while you control a Level 5 or higher \"Witchcrafter\" monster: NEGATE the activation, and if you do, DESTROY that card.",
-                "originalPosition": 25194,
+                "originalPosition": 25267,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is in your GY, except the turn it was sent there: <b>You can BANISH it;</b> SEARCH 1 Level 5 or higher Spellcaster monster then DISCARD 1 card.",
-                "originalPosition": 25195,
+                "originalPosition": 25268,
                 "trailingText": ""
             }
         ],
@@ -230715,13 +231351,147 @@
     {
         "effects": [
             {
+                "mainEffect": "① MAIN PHASE | HOPT | QUICK | <b>You can DISCARD this card;</b> Special Summon 1 Fiend monster from your hand, then DESTROY 1 card you control.",
+                "originalPosition": 25269,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If a card(s) on the field is destroyed by card effect (except the effect of \"Unchained Oni of Shara\") or by battle, while this card is in your GY: You can add this card to your hand or Special Summon it, but place it on the bottom of the Deck when it leaves the field.",
+                "originalPosition": 25270,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Unchained Oni of Shara",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "① HOPT | If this card is Normal Summoned: You can Special Summon 1 Level 4 or lower \"Unchained\" monster from your Deck, except \"Unchained Oni of Shyma\", then DESTROY 1 card you control, also you cannot Special Summon for the rest of this turn, except Fiend monsters.",
+                "originalPosition": 25271,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If this card on the field is destroyed by card effect, except \"Unchained Oni of Shyma\", or by battle: You can Special Summon 1 \"Unchained\" monster from your hand or Deck, except \"Unchained Oni of Shyma\".",
+                "originalPosition": 25272,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Unchained Oni of Shyma",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "① HOPT | If this card is in your hand: <b>You can target up to 3 cards you control;</b> DESTROY them, Special Summon this card, then you can apply any of these effects in sequence (once each), based on the original types of those destroyed cards.\n● Monster: DRAW 1 card.\n● Spell: Change 1 monster's battle position.\n● Trap: DESTROY 1 other card on the field.",
+                "originalPosition": 25273,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "",
+                "originalPosition": 25275,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "",
+                "originalPosition": 25276,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "",
+                "originalPosition": 25277,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If this card on the field is destroyed by card effect: You can DESTROY all monsters on the field.",
+                "originalPosition": 25274,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Unchained Zealot - Kamra",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "\n\n① YOUR END PHASE | HOPT | <b>You can target up to 2 Fiend monsters in your GY that were destroyed this turn;</b> Special Summon them, but for each one, as long as it remains face-up in your Monster Zone, you cannot Special Summon, except Fiend monsters.",
+                "originalPosition": 25278,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If this card on the field would be destroyed, you can DESTROY 1 other face-up card on either field instead.",
+                "originalPosition": 25279,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "2+ monsters, including an \"Unchained Soul\" monster",
+        "name": "Unchained Firelord of Yama",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "\n\n① HOPT | If your opponent Special Summons a monster(s) face-up (except during the Damage Step): <b>You can target 1 of them;</b> DESTROY 1 Fiend monster you control, and if you do, NEGATE the targeted monster's effects until the end of this turn.",
+                "originalPosition": 25280,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | QUICK | When a monster effect is activated on the field and you control a Link-4 or higher \"Unchained\" Link Monster: <b>You can BANISH this card from your GY;</b> DESTROY the monster that activated its effect.",
+                "originalPosition": 25281,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "2+ monsters, including a Fiend monster",
+        "name": "Unchained Soul of Abominable Rage",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "\n\n① When this card is activated: You can SEARCH 1 \"Abomination's Prison\", or 1 \"Unchained\" Spell, except \"Reincarnation of the Unchained\".",
+                "originalPosition": 25282,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② OPT | <b>You can target up to 3 \"Unchained\" cards in your GY, except \"Reincarnation of the Unchained\";</b> shuffle them into the Deck, then you can DESTROY other cards you control up to the number shuffled.",
+                "originalPosition": 25283,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "HOPT ACTIVATION",
+        "name": "Reincarnation of the Unchained",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "① HOPT | <b>Target 2 face-up monsters anywhere on the field, including an \"Unchained Soul\" Link Monster you control;</b> immediately after this effect resolves, Link Summon 1 Fiend Link Monster using only those 2 monsters.",
+                "originalPosition": 25284,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If this Set card is destroyed by card effect: You can Special Summon 1 \"Unchained\" monster from your Deck.",
+                "originalPosition": 25285,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Unchained Hunger",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "① HOPT | QUICK | During damage calculation, if your Spellcaster monster battles an opponent's monster: You can reveal any number of Spells with different names in your hand, and if you do, your battling monster gains 1000 ATK/DEF for each card revealed, until the end of this turn.",
-                "originalPosition": 25196,
+                "originalPosition": 25286,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | QUICK | <b>You can DISCARD 1 Spell;</b> NEGATE the effects of all face-up monsters your opponent currently controls, until the end of this turn.",
-                "originalPosition": 25197,
+                "originalPosition": 25287,
                 "trailingText": ""
             }
         ],
@@ -230733,22 +231503,22 @@
         "effects": [
             {
                 "mainEffect": "",
-                "originalPosition": 25199,
+                "originalPosition": 25289,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25200,
+                "originalPosition": 25290,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25201,
+                "originalPosition": 25291,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n① QUICK | When a Spell Card or effect, or a non-Fusion Spellcaster monster effect, is activated: <b>You can activate 1 of these effects (but you can only use each effect of \"Witchcrafter Vice-Madame\" once per turn);</b> \n● DESTROY 1 card on the field.\n● Special Summon 1 Level 6 or lower \"Witchcrafter\" monster from your hand or Deck.\n● Add 1 \"Witchcrafter\" Spell/Trap from your GY to your hand.",
-                "originalPosition": 25198,
+                "originalPosition": 25288,
                 "trailingText": ""
             }
         ],
@@ -230760,17 +231530,17 @@
         "effects": [
             {
                 "mainEffect": "\n\n① Take control of all your opponent's monsters in this card's column.",
-                "originalPosition": 25202,
+                "originalPosition": 25292,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25204,
+                "originalPosition": 25294,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② If this Set card in its owner's control has left the field by an opponent's effect, and is now in the GY or banished: You can Special Summon this card as an Effect Monster (Fiend/DARK/Level 10/ATK 4000/DEF 4000) with the following effect (this card is NOT treated as a Trap).\n● Unaffected by your opponent's card effects activated in the same column.",
-                "originalPosition": 25203,
+                "originalPosition": 25293,
                 "trailingText": ""
             }
         ],
@@ -230782,12 +231552,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | If this card is Special Summoned: <b>You can declare 1 Monster Type;</b> this card becomes that Type until the end of this turn.",
-                "originalPosition": 25205,
+                "originalPosition": 25295,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② YOUR MAIN PHASE | HOPT | You can Fusion Summon 1 Fusion Monster from your Extra Deck using monsters on either field, including this card.",
-                "originalPosition": 25206,
+                "originalPosition": 25296,
                 "trailingText": ""
             }
         ],
@@ -230799,12 +231569,12 @@
         "effects": [
             {
                 "mainEffect": "① Each time a non-Thunder monster(s) is Special Summoned face-up, while this card is in the Monster Zone: That monster(s) cannot attack this turn, also DESTROY it during the End Phase.",
-                "originalPosition": 25207,
+                "originalPosition": 25297,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is in your GY: <b>You can target 1 face-up card you control;</b> DESTROY it, and if you do, add this card to your hand.",
-                "originalPosition": 25208,
+                "originalPosition": 25298,
                 "trailingText": ""
             }
         ],
@@ -230816,17 +231586,17 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | <b>You can target 1 face-up monster on the field and declare 1 Attribute;</b> it becomes that Attribute.",
-                "originalPosition": 25209,
+                "originalPosition": 25299,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② OPP'S MAIN PHASE | HOPT | QUICK | You can Fusion Summon 1 Fusion Monster from your Extra Deck, by BANISHING this card you control and monsters from your field or GY as material.",
-                "originalPosition": 25210,
+                "originalPosition": 25300,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | If this card is in your GY: <b>You can declare 1 Attribute;</b> this card in the GY becomes that Attribute until the end of this turn.",
-                "originalPosition": 25211,
+                "originalPosition": 25301,
                 "trailingText": ""
             }
         ],
@@ -230838,12 +231608,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | If this card is Xyz Summoned, or if a Trap you own is banished: <b>You can target 1 of your banished Traps;</b> attach it to this card.",
-                "originalPosition": 25212,
+                "originalPosition": 25302,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can detach any number of materials from this card, then target 1 DARK monster in your GY or BANISHment with a Level equal to the number detached;</b> Special Summon it.",
-                "originalPosition": 25213,
+                "originalPosition": 25303,
                 "trailingText": ""
             }
         ],
@@ -230854,13 +231624,30 @@
     {
         "effects": [
             {
+                "mainEffect": "① HOPT | If this card is Normal or Special Summoned: <b>You can BANISH (face-up) 1 Beast monster from your hand or face-up field until the End Phase;</b> Special Summon 1 EARTH Beast monster from your Deck or GY, with an equal or lower Level than that monster's original Level, then your opponent can Special Summon 1 monster from their hand.",
+                "originalPosition": 25304,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② Your opponent's monsters that can attack must attack the monster you control with the highest ATK (their choice, if tied).",
+                "originalPosition": 25305,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Cerynemesia, Mystical Beast of the Forest",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "① When a monster effect that was activated on your opponent's field by targeting a card(s) on the field resolves, if any of those targets are in a different column than that opponent's monster, they can BANISH 1 card from their GY. If they did not, NEGATE the activated effect.",
-                "originalPosition": 25214,
+                "originalPosition": 25306,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can BANISH 1 monster from your GY;</b> Special Summon 1 \"Imposter Token\" (Psychic/EARTH/ATK 800/DEF 800) with the same Level as that monster.",
-                "originalPosition": 25215,
+                "originalPosition": 25307,
                 "trailingText": ""
             }
         ],
@@ -230883,13 +231670,35 @@
     {
         "effects": [
             {
+                "mainEffect": "\n\n① HOPT | QUICK | If this card is in your hand: <b>You can DISCARD 1 Quick-Play or Ritual Spell;</b> Special Summon this card in Defense Position.",
+                "originalPosition": 25308,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② If this card is Special Summoned: You can Set 1 Spell/Trap that mentions \"Light and Darkness Ritual\" from your Deck or GY.",
+                "originalPosition": 25309,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n③ At the start of the Battle Phase: You can make your opponent lose 800 LP, and if you do, this card gains 800 ATK.",
+                "originalPosition": 25310,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "Cannot be Normal Summoned/Set. Must be Special Summoned by its own effect.",
+        "name": "Black Skull Dragon, the Archfiend of Unity",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "① HOPT | If this card is in your hand or GY: <b>You can DISCARD 1 other Spellcaster monster or 1 Spell/Trap;</b> Special Summon this card, but BANISH it when it leaves the field.",
-                "originalPosition": 25216,
+                "originalPosition": 25311,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is Normal or Special Summoned: You can BANISH 1 Level 4 Spellcaster monster from your Deck, and if you do, during the End Phase of this turn, add to your hand or Special Summon that banished monster.",
-                "originalPosition": 25217,
+                "originalPosition": 25312,
                 "trailingText": ""
             }
         ],
@@ -230901,22 +231710,22 @@
         "effects": [
             {
                 "mainEffect": "",
-                "originalPosition": 25220,
+                "originalPosition": 25315,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25221,
+                "originalPosition": 25316,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n① HOPT | If this card is Special Summoned: <b>You can activate 1 of these effects;</b> \n● DESTROY all monsters your opponent controls that were Special Summoned from the Extra Deck.\n● DESTROY all Spells/Traps your opponent controls.",
-                "originalPosition": 25218,
+                "originalPosition": 25313,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | QUICK | When your opponent activates a card effect in the GY: <b>You can BANISH this card you control;</b> Special Summon 1 \"Aleister\" monster from your Deck, and if you do, NEGATE that activated effect.",
-                "originalPosition": 25219,
+                "originalPosition": 25314,
                 "trailingText": ""
             }
         ],
@@ -230927,8 +231736,79 @@
     {
         "effects": [
             {
+                "mainEffect": "",
+                "originalPosition": 25318,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "",
+                "originalPosition": 25319,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "",
+                "originalPosition": 25320,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n① If this card DESTROYS a monster by battle: Place 1 Crown Counter on this card, then apply this effect based on the number of Crown Counters on this card.\n● 1: It gains 400 ATK.\n● 2: It gains 600 ATK.\n● 3: Return it to the Extra Deck, and if you do, DRAW 3 cards.",
+                "originalPosition": 25317,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "2 Level 3 monsters\n\nCannot be used as material for an Xyz Summon. Once per turn, you can also Xyz Summon \"Crowned Siclavee\" by using 1 Beast monster you control with 2000 or less ATK (transfer its materials).",
+        "name": "Crowned Siclavee",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "\n\n① If this card is Link Summoned: <b>You can target 1 monster your opponent controls;</b> DESTROY that monster, also this card, then you can Special Summon 1 non-WATER Machine monster with 1600 or less ATK from your GY.",
+                "originalPosition": 25321,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② If this card is banished: You can SEARCH 1 Machine monster whose ATK equals its own DEF.",
+                "originalPosition": 25322,
+                "trailingText": "\n\nYou can only use each effect of \"Helping Robo for Underwater Combat\" once per turn, also you cannot Special Summon the turn you activate either of this card's effects, except Machine monsters."
+            }
+        ],
+        "leadingText": "2 Machine monsters",
+        "name": "Helping Robo for Underwater Combat",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "\n\n① <b>Activate 1 of these effects;</b> \n● DESTROY all face-up Spells your opponent controls.\n● Target 1 face-up monster your opponent controls; show 1 \"Light and Darkness Ritual\" in your hand or GY, then that monster's ATK becomes 0, also its effects are negated.",
+                "originalPosition": 25323,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "",
+                "originalPosition": 25325,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "",
+                "originalPosition": 25326,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② If this card in its owner's possession is destroyed by an opponent's card: You can DESTROY 1 card in your opponent's hand (at random) or their field.",
+                "originalPosition": 25324,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "HOPT ACTIVATION",
+        "name": "Spell Shattering Sword",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "\n\nActivate 1 of these effects;\n● When your opponent activates a card or effect in response to your \"Sacred Beast\" monster's effect activation: <b>NEGATE that effect.\n● Reveal 1 Level 10 \"Sacred Beast\" monster in your hand;</b> DISCARD 1 card, and if you do, SEARCH 1 \"Illusion Gate\".\n● Shuffle 3 \"Sacred Beast\" Traps from your GY and/or BANISHment into the Deck, then target 1 card your opponent controls; DESTROY it.",
-                "originalPosition": 25222,
+                "originalPosition": 25327,
                 "trailingText": ""
             }
         ],
@@ -230937,17 +231817,17 @@
         "pendulumEffects": [
             {
                 "mainEffect": "",
-                "originalPosition": 25223,
+                "originalPosition": 25328,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25224,
+                "originalPosition": 25329,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25225,
+                "originalPosition": 25330,
                 "trailingText": ""
             }
         ]
@@ -230956,12 +231836,12 @@
         "effects": [
             {
                 "mainEffect": "① <b>Target 1 face-up card on the field;</b> DESTROY it, also for the rest of this turn, you cannot Special Summon Effect Monsters, except from the hand.",
-                "originalPosition": 25226,
+                "originalPosition": 25331,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If a card(s) is destroyed by your \"Blitzclique\" card's effect, while this card is in your GY (except during the Damage Step): You can add this card to your hand.",
-                "originalPosition": 25227,
+                "originalPosition": 25332,
                 "trailingText": ""
             }
         ],
@@ -230973,7 +231853,7 @@
         "effects": [
             {
                 "mainEffect": "\n\nIf you have an \"Aleister\" monster in your field, GY, or BANISHment: <b>Activate 1 of these effects;</b> \n● Fusion Summon 1 \"Invoked\" Fusion Monster from your Extra Deck, by BANISHING 1 monster in your hand or field and 1 monster in your Deck as material.\n● Fusion Summon 1 \"Invoked\" Fusion Monster from your Extra Deck, by BANISHING 1 monster you control and 1 face-up monster your opponent controls as material.",
-                "originalPosition": 25228,
+                "originalPosition": 25333,
                 "trailingText": ""
             }
         ],
@@ -230982,12 +231862,12 @@
         "pendulumEffects": [
             {
                 "mainEffect": "",
-                "originalPosition": 25229,
+                "originalPosition": 25334,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25230,
+                "originalPosition": 25335,
                 "trailingText": ""
             }
         ]
@@ -230995,13 +231875,30 @@
     {
         "effects": [
             {
+                "mainEffect": "① HOPT | <b>Target 1 monster you control and 1 face-up card your opponent controls;</b> DESTROY your monster, and if you do, NEGATE the effects of that opponent's card until the end of this turn.",
+                "originalPosition": 25336,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | If this Set card is sent to the GY: <b>You can target 1 face-up card your opponent controls;</b> NEGATE its effects.",
+                "originalPosition": 25337,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Revenge of the Paper Dolls",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
                 "mainEffect": "① HOPT | If this card is Normal or Special Summoned, and you control \"Regulus, the Prince of Endymion\" or a \"Witchcrafter\" monster, except \"Witchcrafter Seed\": <b>You can target 1 face-up card on the field;</b> BOUNCE it.",
-                "originalPosition": 25231,
+                "originalPosition": 25338,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can BANISH this card from your GY;</b> reveal any number of cards in your hand, including a Spell, shuffle them into the Deck, then DRAW cards equal to the number shuffled.",
-                "originalPosition": 25232,
+                "originalPosition": 25339,
                 "trailingText": ""
             }
         ],
@@ -231013,22 +231910,54 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | <b>You can target 1 other card you control;</b> DESTROY it, and if you do, DRAW 1 card.",
-                "originalPosition": 25234,
+                "originalPosition": 25341,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② YOUR TURN | HOPT | QUICK | When your opponent activates a card or effect: <b>You can DISCARD 1 card;</b> NEGATE that effect.",
-                "originalPosition": 25233,
+                "originalPosition": 25340,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ If you destroyed a Pendulum Monster Card by this card's first effect, during your Main Phase this turn, you can conduct 1 Pendulum Summon of a \"Performapal\" monster(s), \"Magician\" Pendulum Monster(s), and/or \"Odd-Eyes\" monster(s), in addition to your Pendulum Summon (you can only gain this effect once per turn).",
-                "originalPosition": 25235,
+                "originalPosition": 25342,
                 "trailingText": ""
             }
         ],
         "leadingText": "2+ monsters, including a Pendulum Monster",
         "name": "Odd-Eyes Override Dragon",
+        "pendulumEffects": []
+    },
+    {
+        "effects": [
+            {
+                "mainEffect": "① HOPT | <b>You can DISCARD 2 cards, including this card;</b> SEARCH 1 Level 8 Fiend monster.",
+                "originalPosition": 25343,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "",
+                "originalPosition": 25346,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "",
+                "originalPosition": 25347,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n② HOPT | When your Fiend monster is destroyed by battle: You can Special Summon this card from your GY.",
+                "originalPosition": 25344,
+                "trailingText": ""
+            },
+            {
+                "mainEffect": "\n\n③ YOUR MAIN PHASE | HOPT | You can roll a six-sided die and apply this effect based on the result.\n● 1 to 4: Choose 1 monster your opponent controls and take control of it or DESTROY it.\n● 5 or 6: DESTROY 1 card you control.",
+                "originalPosition": 25345,
+                "trailingText": ""
+            }
+        ],
+        "leadingText": "",
+        "name": "Evil Dark Lord - Zorc",
         "pendulumEffects": []
     },
     {
@@ -231047,7 +231976,7 @@
         "effects": [
             {
                 "mainEffect": "Gains 300 ATK for every \"Dark Magician\" or \"Magician of Black Chaos\" in the GYs.",
-                "originalPosition": 25236,
+                "originalPosition": 25348,
                 "trailingText": ""
             }
         ],
@@ -231071,7 +232000,7 @@
         "effects": [
             {
                 "mainEffect": "Fusion Summon 1 Fusion Monster from your Extra Deck, using monsters from your hand or field.",
-                "originalPosition": 25237,
+                "originalPosition": 25349,
                 "trailingText": ""
             }
         ],
@@ -231083,7 +232012,7 @@
         "effects": [
             {
                 "mainEffect": "<b>Target 1 monster in either GY;</b> Special Summon it.",
-                "originalPosition": 25238,
+                "originalPosition": 25350,
                 "trailingText": ""
             }
         ],
@@ -231095,12 +232024,12 @@
         "effects": [
             {
                 "mainEffect": "① MAIN PHASE | HOPT | QUICK | <b>You can DISCARD this card;</b> Fusion Summon 1 Dragon or Spellcaster monster from your Extra Deck, using monsters from your hand or field.",
-                "originalPosition": 25239,
+                "originalPosition": 25351,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If this card is sent to the GY as material for a Fusion Summon: You can Set 1 \"Dracotail\" Spell/Trap from your Deck.",
-                "originalPosition": 25240,
+                "originalPosition": 25352,
                 "trailingText": ""
             }
         ],
@@ -231112,12 +232041,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | If this card is Special Summoned: You can place 1 \"Yummy\" Field Spell from your hand or Deck, face-up on your field, also you cannot Link Summon Link-3 or higher Link Monsters for the rest of this turn.",
-                "originalPosition": 25241,
+                "originalPosition": 25353,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② QUICK | Once per Chain, during the Main Phase or your opponent's Battle Phase: <b>You can pay 100 LP;</b> immediately after this effect resolves, Synchro Summon using monsters you control as material, including a \"Yummy\" monster.",
-                "originalPosition": 25242,
+                "originalPosition": 25354,
                 "trailingText": ""
             }
         ],
@@ -231129,22 +232058,22 @@
         "effects": [
             {
                 "mainEffect": "① MAIN PHASE | QUICK | <b>You can target 1 non-Dragon \"Vanquish Soul\" monster you control;</b> BOUNCE it, and if you do, Special Summon this card from your hand.",
-                "originalPosition": 25243,
+                "originalPosition": 25355,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25245,
+                "originalPosition": 25357,
                 "trailingText": ""
             },
             {
                 "mainEffect": "",
-                "originalPosition": 25246,
+                "originalPosition": 25358,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② QUICK | <b>You can activate 1 of these effects, by revealing monster(s) in your hand with the listed Attribute(s);</b> \n● EARTH: This face-up card is unaffected by your opponent's activated effects this turn.\n● EARTH, FIRE, & DARK: DESTROY 1 other card on the field.",
-                "originalPosition": 25244,
+                "originalPosition": 25356,
                 "trailingText": "\nYou can only use each effect of \"Vanquish Soul Caesar Valius\" once per turn, and cannot activate more than 1 in the same Chain."
             }
         ],
@@ -231156,12 +232085,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | <b>You can detach 1 material from this card;</b> SEARCH 1 \"K9\" card then if your opponent has activated a monster effect this turn, you can Set 1 \"K9\" Quick-Play Spell from your Deck or GY.",
-                "originalPosition": 25247,
+                "originalPosition": 25359,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | QUICK | When your opponent activates a monster effect in the hand or GY: <b>You can detach 1 material from this card;</b> NEGATE that effect.",
-                "originalPosition": 25248,
+                "originalPosition": 25360,
                 "trailingText": ""
             }
         ],
@@ -231173,17 +232102,17 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | If this card is Special Summoned: You can DESTROY all monsters your opponent controls.",
-                "originalPosition": 25249,
+                "originalPosition": 25361,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | QUICK | When your opponent activates a card or effect: <b>You can activate this effect;</b> your opponent can DISCARD 1 card, or that effect is negated.",
-                "originalPosition": 25250,
+                "originalPosition": 25362,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ HOPT | If this card is Tributed: You can SEARCH 1 \"Mitsurugi\" card except \"Ame no Murakumo no Mitsurugi\", then you can Special Summon this card.",
-                "originalPosition": 25251,
+                "originalPosition": 25363,
                 "trailingText": ""
             }
         ],
@@ -231195,17 +232124,17 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If a monster(s) is Tributed (except during the Damage Step): You can Special Summon in Defense Position, both this card from your hand and 1 \"Rikka\" monster from your Deck, except \"Primrose the Rikka Fairy Duo\", also you cannot Special Summon for the rest of this turn, except Plant monsters.",
-                "originalPosition": 25252,
+                "originalPosition": 25364,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can target 1 Plant monster you control;</b> increase or decrease its Level by 2.",
-                "originalPosition": 25253,
+                "originalPosition": 25365,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n③ OPP'S MAIN PHASE | HOPT | QUICK | You can: Immediately after this effect resolves, Xyz Summon 1 Plant Xyz Monster.",
-                "originalPosition": 25254,
+                "originalPosition": 25366,
                 "trailingText": ""
             }
         ],
@@ -231217,12 +232146,12 @@
         "effects": [
             {
                 "mainEffect": "① HOPT | If you control no monsters, or all monsters you control are Plant monsters: You can Special Summon this card from your hand or GY, but BANISH it when it leaves the field, also you cannot Special Summon for the rest of this turn, except Plant monsters.",
-                "originalPosition": 25255,
+                "originalPosition": 25367,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | <b>You can Tribute 1 Plant monster from your hand or field;</b> Special Summon 1 \"Rikka\" monster from your Deck, except \"Rikka Black Princess\".",
-                "originalPosition": 25256,
+                "originalPosition": 25368,
                 "trailingText": ""
             }
         ],
@@ -231234,12 +232163,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | QUICK | <b>You can detach up to 6 materials from this card;</b> send that many Spells/Traps from the field to the GY, then you can Tribute 1 monster on either field.",
-                "originalPosition": 25257,
+                "originalPosition": 25369,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② Each time a monster(s) is Tributed: Attach 1 card from your opponent's GY to 1 Plant Xyz Monster you control.",
-                "originalPosition": 25258,
+                "originalPosition": 25370,
                 "trailingText": ""
             }
         ],
@@ -231251,12 +232180,12 @@
         "effects": [
             {
                 "mainEffect": "\n\n① HOPT | <b>You can detach 2 materials from this card;</b> Special Summon 1 Plant Xyz Monster from your Extra Deck in Defense Position, except \"Rikka Sacred Queen Strenna\", then if you Special Summoned a \"Rikka\" Xyz Monster, you can attach 1 \"Rikka\" monster from your Deck to it.",
-                "originalPosition": 25259,
+                "originalPosition": 25371,
                 "trailingText": ""
             },
             {
                 "mainEffect": "\n\n② HOPT | If a monster(s) is Tributed (except during the Damage Step): You can Set 1 \"Rikka\" Trap from your Deck or GY.",
-                "originalPosition": 25260,
+                "originalPosition": 25372,
                 "trailingText": ""
             }
         ],
@@ -231268,7 +232197,7 @@
         "effects": [
             {
                 "mainEffect": "\n\n<b>When you activate this card, you can also Tribute 1 Plant monster;</b> take 2 \"Rikka\" monsters with the same Level but different names from your Deck, add 1 of them to your hand, and send the other to the GY. If you Tributed a monster at activation, your opponent cannot target \"Rikka\" monsters you control with card effects this turn. For the rest of this turn after this card resolves, you cannot Special Summon from the Extra Deck, except Plant Xyz Monsters.",
-                "originalPosition": 25261,
+                "originalPosition": 25373,
                 "trailingText": ""
             }
         ],
